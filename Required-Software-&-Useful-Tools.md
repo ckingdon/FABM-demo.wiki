@@ -46,9 +46,9 @@ This is useful for checking if dependencies are met for a given binary executabl
 
 
 ### R & RStudio
+scripts for plotting output
 
-
-## NetCDF tools
+### NetCDF tools
 
 [NCO Toolkit](http://nco.sourceforge.net/)
 
