@@ -25,7 +25,11 @@ note: cmake3 is required
 ```
 note that switches to cmake3 are case sensitive
 ```
-[~/fabm-demo/build/fabm0d]$ cmake3 ../../git/fabm/src/drivers/0d -DGOTM_BASE=../../git/gotm -DCMAKE_Fortran_COMPILER=/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort 2>&1 | tee ../log.cmake3
+[~/fabm-demo/build/fabm0d]$ cmake3 \
+      ../../git/fabm/src/drivers/0d \
+      -DGOTM_BASE=../../git/gotm \
+      -DCMAKE_Fortran_COMPILER=/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort \
+      2>&1 | tee ../log.cmake3
 ```
 what's happening here:
 cmake3 <path to FABM's 0d driver source code> -DGOTM_BASE=<path to GOTM source code> -DCMAKE_Fortran_COMPILER=<path to Intel compiler>
@@ -47,8 +51,12 @@ CMake Error at .../fabm-demo-repo/git/gotm/CMakeLists.txt:51 (message):
 [~/fabm-demo/git/gotm]$ cd ../../build/fabm0d
 ```
 ```
-[~/fabm-demo/build/fabm0d]$ cmake3 ../../git/fabm/src/drivers/0d -DGOTM_BASE=../../git/gotm -DCMAKE_Fortran_COMPILER=/cm/shared/apps
-/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort 2>&1 | tee ../log.cmake3                                   
+[~/fabm-demo/build/fabm0d]$ cmake3 \
+../../git/fabm/src/drivers/0d \
+-DGOTM_BASE=../../git/gotm \
+-DCMAKE_Fortran_COMPILER=/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort \
+2>&1 | tee ../log.cmake3                                   
+
 -- The Fortran compiler identification is Intel 17.0.6.20171215                                                              
 -- Check for working Fortran compiler: /cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort      
 -- Check for working Fortran compiler: /cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort -works
