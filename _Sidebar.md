@@ -1,5 +1,5 @@
 Operating Environment
-1. Shell & Operating System
+1. [Shell & Operating System](https://github.com/NOAA-GLERL/FABM-tutorial/wiki/Shell-&-Operating-System)
 2. Required Software & Tools
 3. CMake Explained
 4. Capturing Program Output Messages
