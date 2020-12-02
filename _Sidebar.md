@@ -6,6 +6,8 @@ Operating Environment
 
 Examples & Scenarios
 1. [FABM0d: GOTM + NPZD in an aquarium](https://github.com/NOAA-GLERL/FABM-tutorial/wiki/FABM0d:-GOTM---NPZD-in-an-aquarium)
+* compiling
+* running
 2. FABM0d: GOTM + NPZD + carbonate
 3. 
 4.
