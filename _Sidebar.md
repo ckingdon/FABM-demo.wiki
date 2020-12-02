@@ -14,3 +14,5 @@ Examples & Scenarios
 Plotting & Exploring Output
 1. CLI tools
 2. Plotting Model Outputs
+
+[References](https://github.com/NOAA-GLERL/FABM-tutorial/wiki/References)
