@@ -10,3 +10,7 @@ Examples & Scenarios
 3. 
 4.
 5. ERSEM-FVCOM
+
+Plotting & Exploring Output
+1. CLI tools
+2. Plotting Model Outputs
