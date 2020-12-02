@@ -4,3 +4,6 @@ Butenschön, M., Clark, J., Aldridge, J.N., Allen, J.I., Artioli, Y., Blackford,
 
 Chen, C., Beardsley, R., Cowles, G., 2006. An Unstructured Grid, Finite-Volume Coastal Ocean Model (FVCOM) System. Oceanography 19, 78–89. https://doi.org/10.5670/oceanog.2006.92
 
+Zotero citation format:
+Elsevier - Harvard (with titles)
+
