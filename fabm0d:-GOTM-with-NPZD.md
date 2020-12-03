@@ -4,7 +4,7 @@ biogeochemical model: [NPZD](https://github.com/fabm-model/fabm/blob/master/src/
 
 In this scenario GOTM is the physical **host** model, and NPZD is a built-in generic NPZD biogeochemical model [Fennel & Neumann 1996, Burchard et al. 2005](References). The binary executable fabm0d will be created.
 
-## Create Directory Tree
+# Create Directory Tree
 ```
 [~]$ mkdir fabm-demo
 [~]$ mkdir -p fabm-demo/git
