@@ -1,11 +1,11 @@
 Operating Environment
-1. [Shell & Operating System](https://github.com/NOAA-GLERL/FABM-tutorial/wiki/Shell-&-Operating-System)
-2. [Required Software & Useful Tools](https://github.com/NOAA-GLERL/FABM-tutorial/wiki/Required-Software-&-Useful-Tools)
-3. CMake Explained
-4. Capturing Output Logs & Messages
+1. [[Shell & Operating System]]
+2. [[Required Software & Useful Tools]]
+3. [[CMake]]
+4. [[Capturing Output Logs & Messages]]
 
 Examples & Scenarios
-1. [[fabm0d: GOTM and NPZD]]
+1. [[fabm0d: GOTM w NPZD]]
     - compiling the model
     - running the model
 2. FABM0d: GOTM + NPZD + carbonate
