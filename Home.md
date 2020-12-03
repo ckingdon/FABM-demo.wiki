@@ -2,6 +2,8 @@ This repository offers examples of how aquatic biogeochemical/ecosystem models c
 
 Several simple scenarios are presented. The guidance provided may be coarse and/or sparse. Links to documentation with greater detail will be provided when possible. If you find something that requires further explanation, feel free to contact me (Clayton) directly, or post comments via the [issues](https://github.com/NOAA-GLERL/FABM-tutorial/issues) page.
 
+The instructions for organizing and naming directories names are only suggestions. You are free to arrange files and directories any way that you like.
+
 Finally, this guide is written for users of the GLERL HPC (rh***2) circa Dec 2020, but *may* be useful for compiling and running FABM and related models on other systems.
 
 Happy FABM-ing!!!
