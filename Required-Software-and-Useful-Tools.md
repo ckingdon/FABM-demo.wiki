@@ -19,6 +19,7 @@ Located here:
 
 ### ldd
 This is useful for checking if dependencies are met for a given binary executable.
+
 ```
 [~/../build/fabm0d]$ ldd ../../bin/fabm0d
         linux-vdso.so.1 =>  (0x00002aaaaaaab000)                      
@@ -31,6 +32,21 @@ This is useful for checking if dependencies are met for a given binary executabl
         libdl.so.2 => /lib64/libdl.so.2 (0x00002aaaab5d0000)          
         /lib64/ld-linux-x86-64.so.2 (0x0000555555554000)              
 ```
+
+### locate
+Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found.
+```
+[~/../build/fabm0d]$ locate libnetcdff.so.6 | grep -v home         
+/cm/shared/apps/netcdf-fortran/gcc/64/4.4.5/lib/libnetcdff.so.6    
+/cm/shared/apps/netcdf-fortran/gcc/64/4.4.5/lib/libnetcdff.so.6.2.1
+/usr/local/lib/libnetcdff.so.6                                     
+/usr/local/lib/libnetcdff.so.6.1.1                                 
+
+[~/../build/fabm0d]$ locate libnetcdf.so.13 | grep -v home
+/usr/local/lib/libnetcdf.so.13                            
+/usr/local/lib/libnetcdf.so.13.0.0                        
+```
+`grep -v home` ignores output that contains 'home' (i.e. don't show files in users' home directories)
 
 
 ### R & RStudio
