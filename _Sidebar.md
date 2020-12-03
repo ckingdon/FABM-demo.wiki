@@ -1,8 +1,8 @@
 Operating Environment
 1. [[Shell and Operating System]]
 2. [[Required Software and Useful Tools]]
-3. [[CMake]]
-4. [[Capturing Output Logs & Messages]]
+3. [[more on CMake]]
+4. [[Capturing Output Logs and Messages]]
 
 Examples & Scenarios
 1. [[fabm0d: GOTM with NPZD]]
