@@ -49,7 +49,7 @@ Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` 
 `grep -v home` ignores output that contains 'home' (i.e. don't show files in users' home directories)
 
 
-### LD_LIBRARY_PATH
+### $LD_LIBRARY_PATH
 ```
 [~/../build/fabm0d]$ echo $LD_LIBRARY_PATH                                                                                   
 /cm/shared/apps/mvapich2/intel/64/2.2rc1/lib:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/compiler/lib/intel64:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/mpi/intel64/lib                                           
