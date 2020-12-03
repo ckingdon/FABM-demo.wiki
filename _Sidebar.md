@@ -1,6 +1,6 @@
 Operating Environment
-1. [[Shell & Operating System]]
-2. [[Required Software & Useful Tools]]
+1. [[Shell and Operating System]]
+2. [[Required Software and Useful Tools]]
 3. [[CMake]]
 4. [[Capturing Output Logs & Messages]]
 
