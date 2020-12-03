@@ -5,7 +5,7 @@ Operating Environment
 4. Capturing Output Logs & Messages
 
 Examples & Scenarios
-1. [[fabm0d with GOTM & NPZD|fabm0d with GOTM &amp; NPZD]]
+1. [[fabm0d with GOTM & NPZD|fabm0d with GOTM and NPZD]]
 1. [fabm0d with GOTM & NPZD](fabm0d with GOTM &amp; NPZD)
 1. [FABM0d: GOTM & NPZD in an aquarium](https://github.com/NOAA-GLERL/FABM-tutorial/wiki/FABM0d:-GOTM---NPZD-in-an-aquarium)
     - compiling the model
