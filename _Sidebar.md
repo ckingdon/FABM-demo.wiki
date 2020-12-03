@@ -1,18 +1,16 @@
 Operating Environment
-
-[[Shell and Operating System]]
-
-[[Required Software and Handy Tools]]
-
-[[More About CMake]]
-
-[[Capturing Output Logs and Messages]]
-
+- [[Shell and Operating System]]
+- [[Required Software and Handy Tools]]
+- [[More About CMake]]
+- [[Capturing Output Logs and Messages]]
 
 Examples & Scenarios
 1. [[fabm0d: GOTM with NPZD]]
-    - compiling the model
-    - running the model
+    - [[Compiling the fabm0d Model Binary]]
+    - [[Model Inputs and Test Run]]
+    - [[Key Functions]]
+    - [[Outputs]]
+
 2. [[fabm0d: GOTM with NPZD and Carbonate]]
 3. 
 4.
