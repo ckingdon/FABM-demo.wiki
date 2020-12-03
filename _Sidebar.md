@@ -13,7 +13,7 @@ Examples & Scenarios
 3. 
 4.
 5. ERSEM-FVCOM
-6. [[test|title: test + test]]
+6. [[test|title: test & test]]
 
 Plotting & Exploring Output
 1. CLI tools
