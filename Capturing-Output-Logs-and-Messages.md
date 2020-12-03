@@ -19,4 +19,4 @@ This is a linux/unix shell "trick" to capture **all** output (i.e. both STDOUT a
 
 ```log.filename``` is the specified file
 
-More about capturing I/O [here](https://www.brianstorti.com/understanding-shell-script-idiom-redirect/)
+More about capturing I/O here: https://www.brianstorti.com/understanding-shell-script-idiom-redirect/
