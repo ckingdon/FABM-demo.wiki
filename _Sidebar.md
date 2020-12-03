@@ -5,7 +5,7 @@ Operating Environment
 4. Capturing Output Logs & Messages
 
 Examples & Scenarios
-1. [[fabm0d: GOTM and NPZD|fabm0d: GOTM & NPZD]]
+1. [[fabm0d: GOTM and NPZD]]
     - compiling the model
     - running the model
 2. FABM0d: GOTM + NPZD + carbonate
