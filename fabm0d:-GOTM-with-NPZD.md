@@ -18,7 +18,7 @@ In this scenario GOTM is the physical **host** model, and NPZD is a built-in gen
 [~]$ git clone https://github.com/gotm-model/code.git fabm-demo/git/gotm/
 ```
 ### Configure Model Software with CMake
-note: [[cmake3|Required Software and Handy Tools#CMake3]] is required
+note: [[cmake3|Required Software and Useful Tools#CMake3]] is required
 ```
 [~]$ cd fabm-demo/build/fabm0d
 ```
@@ -96,7 +96,7 @@ make install 2>&1 | tee ../log.make-install
 [~/fabm-demo/build/fabm0d]$ ../../bin/fabm0d -h                                                                                     
 ../../bin/fabm0d: error while loading shared libraries: libnetcdff.so.6: cannot open shared object file: No such file or directory                                                                                                                        
 ```
-Use [[ldd|Required Software and Handy Tools#ldd]] to check for missing library dependencies.
+Use [[ldd|Required Software and Useful Tools#ldd]] to check for missing library dependencies.
 ```
 [~/fabm-demo/build/fabm0d]$ ldd ../../bin/fabm0d                             
         linux-vdso.so.1 =>  (0x00002aaaaaaab000)                      
@@ -110,7 +110,7 @@ Use [[ldd|Required Software and Handy Tools#ldd]] to check for missing library d
         /lib64/ld-linux-x86-64.so.2 (0x0000555555554000)              
 ```
 
-Shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found. Use [[locate|Required Software and Handy Tools#locate]] to find them .. they're in `/usr/local/lib`. [[Pre-pend this directory|Required Software and Handy Tools#ld_library_path]] to the shell variable `$LD_LIBRARY_PATH`.
+Shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found. Use [[locate|Required Software and Useful Tools#locate]] to find them .. they're in `/usr/local/lib`. [[Pre-pend this directory|Required Software and Useful Tools#ld_library_path]] to the shell variable `$LD_LIBRARY_PATH`.
 
 ```
 [~/../build/fabm0d]$ LD_LIBRARY_PATH=/usr/local/lib:${LD_LIBRARY_PATH}
