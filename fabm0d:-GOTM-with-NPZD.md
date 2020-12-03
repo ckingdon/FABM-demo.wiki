@@ -1,11 +1,10 @@
-physical model: [GOTM](link)
-aquatic biogeochemical model: [NPZD](link to fabm src)
+physical model: [GOTM](https://gotm.net/portfolio/) and [code](https://github.com/gotm-model/code)
 
-In this scenario GOTM is the physical host model, and NPZD is a built-in generic [NPZD](link) biogeochemical model. The binary executable fabm0d will be created.
+biogeochemical model: [NPZD](https://github.com/fabm-model/fabm/blob/master/src/models/gotm/npzd.F90)
 
-The instructions for organizing and naming directories names are only suggestions. If you would like to arrange your directories differently then feel free to do so.
+In this scenario GOTM is the physical **host** model, and NPZD is a built-in generic NPZD biogeochemical model [Fennel & Neumann 1996, Burchard et al. 2005](References). The binary executable fabm0d will be created.
 
-create directory tree:
+## Create Directory Tree
 ```
 [~]$ mkdir fabm-demo
 [~]$ mkdir -p fabm-demo/git
@@ -13,17 +12,17 @@ create directory tree:
 [~]$ mkdir -p fabm-demo/git/gotm
 [~]$ mkdir -p fabm-demo/build/fabm0d
 ```
-clone FABM and GOTM repos into respective directories:
+## Clone FABM and GOTM repos into their respective directories:
 ```
 [~]$ git clone https://github.com/fabm-model/fabm.git fabm-demo/git/fabm/
 [~]$ git clone https://github.com/gotm-model/code.git fabm-demo/git/gotm/
 ```
-configure and make to create the fabm0d binary:
-note: cmake3 is required
+## Configure Model Software with CMake
+note: [[cmake3|Required Software and Handy Tools#CMake3]] is required
 ```
 [~]$ cd fabm-demo/build/fabm0d
 ```
-note that switches to cmake3 are case sensitive
+note: cmake3 switches/arguments to are case sensitive
 ```
 [~/fabm-demo/build/fabm0d]$ cmake3 \
       ../../git/fabm/src/drivers/0d \
@@ -31,31 +30,38 @@ note that switches to cmake3 are case sensitive
       -DCMAKE_Fortran_COMPILER=/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort \
       2>&1 | tee ../log.cmake3
 ```
-what's happening here:
-cmake3 <path to FABM's 0d driver source code> -DGOTM_BASE=<path to GOTM source code> -DCMAKE_Fortran_COMPILER=<path to Intel compiler>
+What's happening here?
 ```
-2>&1 | tee ../log.filename
+cmake3 \
+      <path to FABM's 0d driver source code> \
+      -DGOTM_BASE=<path to GOTM source code> \
+      -DCMAKE_Fortran_COMPILER=<path to Intel compiler> \
+      2>&1 | tee ../log.filename
 ```
-This has nothing to do with cmake3. It is a linux/unix "trick" to capture all output (i.e. STDOUT and STDERR) from a command that doesn't make it obvious if/where its native log files are placed, while allowing output to screen. This can be appended to almost any shell command to capture output.
+See [[Capturing Output Logs and Messages]] for details on `2>&1 | tee`
 
-You may receive an error similar to this:
+
+You may receive an error similar to this ...
 ```
 CMake Error at .../fabm-demo-repo/git/gotm/CMakeLists.txt:51 (message):
   Flexible output manager not found at extern/flexout.  Please retrieve this              
   submodule first by running "git submodule update --init --recursive" within             
   your GOTM source directory.                                                             
 ```
+Follow the direction provided by the error message to update your local GOTM repo  ...
 ```
 [~/fabm-demo/build/fabm0d]$ cd ../../git/gotm/                 
 [~/fabm-demo/git/gotm]$ git submodule update --init --recursive 
 [~/fabm-demo/git/gotm]$ cd ../../build/fabm0d
 ```
+Now, re-configure with `cmake3` ...
 ```
 [~/fabm-demo/build/fabm0d]$ cmake3 \
-../../git/fabm/src/drivers/0d \
--DGOTM_BASE=../../git/gotm \
--DCMAKE_Fortran_COMPILER=/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort \
-2>&1 | tee ../log.cmake3                                   
+[~/fabm-demo/build/fabm0d]$ cmake3 \
+      ../../git/fabm/src/drivers/0d \
+      -DGOTM_BASE=../../git/gotm \
+      -DCMAKE_Fortran_COMPILER=/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort \
+      2>&1 | tee ../log.cmake3
 
 -- The Fortran compiler identification is Intel 17.0.6.20171215                                                              
 -- Check for working Fortran compiler: /cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort      
@@ -71,17 +77,25 @@ CMake Error at .../fabm-demo-repo/git/gotm/CMakeLists.txt:51 (message):
 -- Build files have been written to: /home/kingdon/projects/fabm-demo-repo/build/fabm0d
 ```
 
-Note that the default location for the fabm0d binary executable is $HOME/local/fabm/0d. You can change this by specifying the path to the directory with 
+Note that the default location for the fabm0d binary executable is `$HOME/local/fabm/0d`. You can specify your preferred location for `fabm0d` with ...
 ```
 -DCMAKE_INSTALL_PREFIX=~/fabm-demo 
 ```
-This will create the binary file  ~/fabm-demo/bin/fabm0d
+This means the binary model executable will be `~/fabm-demo/bin/fabm0d`.
 
-Now, run the binary with the -h switch
+
+## Make and Install to create the **fabm0d** binary executable:
+
+```
+make install 2>&1 | tee ../log.make-install
+```
+
+Test the binary with the `-h` argument.
 ```
 [~/fabm-demo/build/fabm0d]$ ../../bin/fabm0d -h                                                                                     
 ../../bin/fabm0d: error while loading shared libraries: libnetcdff.so.6: cannot open shared object file: No such file or directory                                                                                                                        
 ```
+Use [[ldd|Required Software and Handy Tools#ldd]] to check for missing library dependencies.
 ```
 [~/fabm-demo/build/fabm0d]$ ldd ../../bin/fabm0d                             
         linux-vdso.so.1 =>  (0x00002aaaaaaab000)                      
@@ -95,9 +109,14 @@ Now, run the binary with the -h switch
         /lib64/ld-linux-x86-64.so.2 (0x0000555555554000)              
 ```
 
-More on library linking:
-https://www.unidata.ucar.edu/support/help/MailArchives/netcdf/msg13001.html
-https://www.hpc.dtu.dk/?page_id=1180
+Shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found. `locate` was used to find that they're in `/usr/local/lib`. [[Pre-pend this directory|Required Software and Handy Tools#ld_library_path]] to the shell variable `LD_LIBRARY_PATH`.
+
+```
+[~/../build/fabm0d]$ LD_LIBRARY_PATH=/usr/local/lib:${LD_LIBRARY_PATH}
+```
+
+
+
 
 Notes:
 cmake version 3.0+ required
