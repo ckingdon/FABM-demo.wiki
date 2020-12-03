@@ -4,7 +4,7 @@ biogeochemical model: [NPZD](https://github.com/fabm-model/fabm/blob/master/src/
 
 In this scenario GOTM is the physical **host** model, and NPZD is a built-in generic NPZD biogeochemical model [Fennel & Neumann 1996, Burchard et al. 2005](References). The binary executable fabm0d will be created.
 
-# Create Directory Tree
+### Create Directory Tree
 ```
 [~]$ mkdir fabm-demo
 [~]$ mkdir -p fabm-demo/git
@@ -12,12 +12,12 @@ In this scenario GOTM is the physical **host** model, and NPZD is a built-in gen
 [~]$ mkdir -p fabm-demo/git/gotm
 [~]$ mkdir -p fabm-demo/build/fabm0d
 ```
-## Clone FABM and GOTM repos into their respective directories:
+### Clone FABM and GOTM repos into their respective directories:
 ```
 [~]$ git clone https://github.com/fabm-model/fabm.git fabm-demo/git/fabm/
 [~]$ git clone https://github.com/gotm-model/code.git fabm-demo/git/gotm/
 ```
-## Configure Model Software with CMake
+### Configure Model Software with CMake
 note: [[cmake3|Required Software and Handy Tools#CMake3]] is required
 ```
 [~]$ cd fabm-demo/build/fabm0d
@@ -84,7 +84,7 @@ Note that the default location for the fabm0d binary executable is `$HOME/local/
 This means the binary model executable will be `~/fabm-demo/bin/fabm0d`.
 
 
-## Make and Install to create the **fabm0d** binary executable:
+### Make and Install to create the ***fabm0d*** binary executable:
 
 ```
 make install 2>&1 | tee ../log.make-install
@@ -114,14 +114,21 @@ Shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found. `loca
 ```
 [~/../build/fabm0d]$ LD_LIBRARY_PATH=/usr/local/lib:${LD_LIBRARY_PATH}
 ```
-
-
-
-
-Notes:
-cmake version 3.0+ required
-modules are:
-[~/../build/fabm0d]$ module list -t
-Currently Loaded Modulefiles:      
-intel/compiler/64/2017/17.0.6      
-mvapich2/intel/64/2.2rc1         
+### Test
+```
+[~/../build/fabm0d]$ ../../bin/fabm0d -h                                      
+ ------------------------------------------------------------------------     
+ 0D FABM driver (using GOTM infrastructure)                                   
+ FABM version:    unknown (unknown branch)                                    
+ Started on  20201203 175617.817                                              
+ ------------------------------------------------------------------------     
+usage: fabm0d [OPTIONS]                                                       
+                                                                              
+Without further options, fabm0d run using default input filenames.            
+                                                                              
+fabm0d options:                                                               
+                                                                              
+  -h, --help        print usage information and exit                          
+  -r, --run_nml     namelist file with simualtion settings - default run.nml  
+  -y, --yaml file   yaml-formatted file FABM configuration - default fabm.yaml
+```
