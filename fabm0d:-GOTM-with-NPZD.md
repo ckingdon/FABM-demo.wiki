@@ -110,7 +110,7 @@ Use [[ldd|Required Software and Handy Tools#ldd]] to check for missing library d
         /lib64/ld-linux-x86-64.so.2 (0x0000555555554000)              
 ```
 
-Shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found. Use [[locate|Required Software and Handy Tools#locate]] to find them .. they're in `/usr/local/lib`. [[Pre-pend this directory|Required Software and Handy Tools#ld_library_path]] to the shell variable `LD_LIBRARY_PATH`.
+Shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found. Use [[locate|Required Software and Handy Tools#locate]] to find them .. they're in `/usr/local/lib`. [[Pre-pend this directory|Required Software and Handy Tools#ld_library_path]] to the shell variable `$LD_LIBRARY_PATH`.
 
 ```
 [~/../build/fabm0d]$ LD_LIBRARY_PATH=/usr/local/lib:${LD_LIBRARY_PATH}
