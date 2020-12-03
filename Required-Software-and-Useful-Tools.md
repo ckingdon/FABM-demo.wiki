@@ -14,11 +14,11 @@ Located here:
 /cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort
 ```
 
-
 ### gfortran
+Another compiler. Provide details on IEEE_ARITHMETIC agrument.
 
 ### ldd
-This is useful for checking if dependencies are met for a given binary executable.
+Check if dependencies are availabe for a given binary executable.
 
 ```
 [~/../build/fabm0d]$ ldd ../../bin/fabm0d
@@ -47,6 +47,23 @@ Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` 
 /usr/local/lib/libnetcdf.so.13.0.0                        
 ```
 `grep -v home` ignores output that contains 'home' (i.e. don't show files in users' home directories)
+
+
+### LD_LIBRARY_PATH
+```
+[~/../build/fabm0d]$ echo $LD_LIBRARY_PATH                                                                                   
+/cm/shared/apps/mvapich2/intel/64/2.2rc1/lib:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/compiler/lib/intel64:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/mpi/intel64/lib                                           
+                                                                                                                             
+[~/../build/fabm0d]$ LD_LIBRARY_PATH=/usr/local/lib:${LD_LIBRARY_PATH}                                                       
+                                                                                                                             
+[~/../build/fabm0d]$ echo $LD_LIBRARY_PATH                                                                                   
+/usr/local/lib:/cm/shared/apps/mvapich2/intel/64/2.2rc1/lib:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/compiler/lib/intel64:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/mpi/intel64/lib                            
+
+More on library linking:
+
+https://www.unidata.ucar.edu/support/help/MailArchives/netcdf/msg13001.html
+
+https://www.hpc.dtu.dk/?page_id=1180
 
 
 ### R & RStudio
