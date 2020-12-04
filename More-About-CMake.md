@@ -11,5 +11,6 @@ generate
 * creates build files for specified targets
 * libraries / executables / custom commands are converted to a set of Makefiles to be executed by "make install"
 
-Read more on CMake here: https://www.aosabook.org/en/cmake.html
+Read more on CMake: https://www.aosabook.org/en/cmake.html
+Differences between Make and CMake: https://prateekvjoshi.com/2014/02/01/cmake-vs-make/
 
