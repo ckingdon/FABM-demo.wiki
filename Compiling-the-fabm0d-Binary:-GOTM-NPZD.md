@@ -22,7 +22,7 @@ note: [[cmake3|Required Software and Useful Tools#CMake3]] is required
 note: cmake3 arguments to are case sensitive
 
 To configure the software in preparation for building ...
-```console
+```
 cmake3 \
       <path to FABM's 0d driver source code> \
       -DGOTM_BASE=<path to GOTM source code> \
@@ -41,21 +41,21 @@ See [[Capturing Output Logs and Messages]] for details on `2>&1 | tee`
 
 
 You may receive an error similar to this ...
-```
+```console
 CMake Error at .../fabm-demo-repo/git/gotm/CMakeLists.txt:51 (message):
   Flexible output manager not found at extern/flexout.  Please retrieve this              
   submodule first by running "git submodule update --init --recursive" within             
   your GOTM source directory.                                                             
 ```
 Follow the direction provided by the error message to update your local GOTM repo  ...
-```
+```console
 [~/fabm-demo/build/fabm0d]$ cd ../../git/gotm/                 
 [~/fabm-demo/git/gotm]$ git submodule update --init --recursive 
 [~/fabm-demo/git/gotm]$ cd ../../build/fabm0d
 ```
 
 Now, re-configure with `cmake3` ...
-```
+```console
 [~/fabm-demo/build/fabm0d]$ cmake3 \
 [~/fabm-demo/build/fabm0d]$ cmake3 \
       ../../git/fabm/src/drivers/0d \
@@ -92,12 +92,12 @@ make install 2>&1 | tee ../log.make-install
 ```
 
 #### test the binary with the `-h` argument
-```
+```console
 [~/fabm-demo/build/fabm0d]$ ../../bin/fabm0d -h                                                                                     
 ../../bin/fabm0d: error while loading shared libraries: libnetcdff.so.6: cannot open shared object file: No such file or directory                                                                                                                        
 ```
 Use [[ldd|Required Software and Useful Tools#ldd]] to check for missing library dependencies.
-```
+```console
 [~/fabm-demo/build/fabm0d]$ ldd ../../bin/fabm0d                             
         linux-vdso.so.1 =>  (0x00002aaaaaaab000)                      
         libnetcdff.so.6 => not found                                  
@@ -112,11 +112,11 @@ Use [[ldd|Required Software and Useful Tools#ldd]] to check for missing library 
 
 Shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found. Use [[locate|Required Software and Useful Tools#locate]] to find them .. they're in `/usr/local/lib`. [[Pre-pend this directory|Required Software and Useful Tools#ld_library_path]] to the shell variable `$LD_LIBRARY_PATH`.
 
-```
+```console
 [~/../build/fabm0d]$ LD_LIBRARY_PATH=/usr/local/lib:${LD_LIBRARY_PATH}
 ```
 
-```
+```console
 [~/../build/fabm0d]$ ../../bin/fabm0d -h                                      
  ------------------------------------------------------------------------     
  0D FABM driver (using GOTM infrastructure)                                   
