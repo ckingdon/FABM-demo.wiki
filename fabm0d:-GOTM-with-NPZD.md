@@ -4,7 +4,7 @@ biogeochemical model: [NPZD](https://github.com/fabm-model/fabm/blob/master/src/
 
 In this scenario GOTM ([Burchard et al. 1999](References)) is the **host** model, and NPZD is a built-in generic NPZD biogeochemical model ([Fennel & Neumann 1996, Burchard et al. 2005](References)). The binary executable fabm0d will be created.
 
-[[Compiling the fabm0d Binary: GOTM NPZD]]  
-[[Model Inputs and Test Run: GOTM NPZD]]  
-[[Key Functions: GOTM NPZD]]  
-[[Outputs: GOTM NPZD]]  
+* [[Compiling the fabm0d Binary: GOTM NPZD]]  
+* [[Model Inputs and Test Run: GOTM NPZD]]  
+* [[Key Functions: GOTM NPZD]]  
+* [[Outputs: GOTM NPZD]]  
