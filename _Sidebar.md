@@ -1,6 +1,6 @@
 Examples & Scenarios
 1. [[fabm0d: GOTM with NPZD]]
-    - [[Compiling the fabm0d Model Binary]]
+    - [[Compiling the fabm0d Binary]]
     - [[Model Inputs and Test Run]]
     - [[Key Functions]]
     - [[Outputs]]
