@@ -59,11 +59,7 @@ Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` 
 [~/../build/fabm0d]$ echo $LD_LIBRARY_PATH                                                                                   
 /usr/local/lib:/cm/shared/apps/mvapich2/intel/64/2.2rc1/lib:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/compiler/lib/intel64:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/mpi/intel64/lib                            
 ```
-More on library linking:
-
-https://www.unidata.ucar.edu/support/help/MailArchives/netcdf/msg13001.html
-
-https://www.hpc.dtu.dk/?page_id=1180
+More on library linking [here](https://www.unidata.ucar.edu/support/help/MailArchives/netcdf/msg13001.html) and [here](https://www.hpc.dtu.dk/?page_id=1180)
 
 
 ### R & RStudio
