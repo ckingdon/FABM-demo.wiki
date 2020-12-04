@@ -1,6 +1,6 @@
 #### create directory tree
 
-```
+```console
 [~]$ mkdir fabm-demo
 [~]$ mkdir -p fabm-demo/git
 [~]$ mkdir -p fabm-demo/git/fabm
@@ -9,20 +9,20 @@
 ```
 
 #### clone FABM and GOTM github repositories into their respective directories
-```
+```console
 [~]$ git clone https://github.com/fabm-model/fabm.git fabm-demo/git/fabm/
 [~]$ git clone https://github.com/gotm-model/code.git fabm-demo/git/gotm/
 ```
 
 #### configure model software with CMake
 note: [[cmake3|Required Software and Useful Tools#CMake3]] is required
-```
+```console
 [~]$ cd fabm-demo/build/fabm0d
 ```
 note: cmake3 arguments to are case sensitive
 
 To configure the software in preparation for building ...
-```
+```console
 cmake3 \
       <path to FABM's 0d driver source code> \
       -DGOTM_BASE=<path to GOTM source code> \
@@ -30,7 +30,7 @@ cmake3 \
       2>&1 | tee ../log.filename
 ```
 Specifically ...
-```
+```console
 [~/fabm-demo/build/fabm0d]$ cmake3 \
       ../../git/fabm/src/drivers/0d \
       -DGOTM_BASE=../../git/gotm \
