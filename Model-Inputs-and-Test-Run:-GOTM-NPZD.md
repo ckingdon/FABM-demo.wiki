@@ -14,7 +14,7 @@ Make a working directory and create a symbolic link to `fabm0d` in it. Copy inpu
 lrwxrwxrwx 1   13 Dec  1 20:27 fabm0d -> ../bin/fabm0d
 -rwxr-xr-x 1 1.7K Dec  1 20:25 fabm-gotm-npzd.yaml
 -rwxr-xr-x 1  376 Dec  1 20:20 output.yaml
--rwxr-xr-x 1  814 Dec  4 22:00 run.nml
+-rwxr-xr-x 1  814 Dec  1 22:00 run.nml
 
 ```
 
