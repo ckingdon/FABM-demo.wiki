@@ -2,7 +2,9 @@
 
 Version 3 or above is required by FABM. Version 3+ is named **`cmake3`** (to differentiate from lower `cmake` versions) and it is used throughout this wiki.
 
-[[CMake|More About CMake]] is a build-system generator. It uses its own variables to perform three major tasks in preparing software to be built: stores variables for the build, configures the build framework with those stored variables, and generates the specified build files.
+CMake is a build-system generator. It uses its own variables to perform three major tasks in preparing software to be built: stores variables for the build, configures the build framework with those stored variables, and generates the specified build files.
+
+See [[More About CMake]] for more.
 
 ### make install
 Copies required libraries and the binary executable(s) to appropriate locations.
