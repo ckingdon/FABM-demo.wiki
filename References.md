@@ -4,9 +4,13 @@ Butenschön, M., Clark, J., Aldridge, J.N., Allen, J.I., Artioli, Y., Blackford,
 
 Burchard, H., Deleersnijder, E., Meister, A., 2005. Application of modified Patankar schemes to stiff biogeochemical models for the water column. Ocean Dynamics 55, 326–337. https://doi.org/10.1007/s10236-005-0001-x
 
+Burchard, H., Bolding, K., Ruiz-Villarreal, M., 1999. GOTM, a general ocean turbulence model. Theory, implementation and test cases. [link](https://www.researchgate.net/publication/258127949_GOTM_a_general_ocean_turbulence_model_Theory_implementation_and_test_cases)
+
 Chen, C., Beardsley, R., Cowles, G., 2006. An Unstructured Grid, Finite-Volume Coastal Ocean Model (FVCOM) System. Oceanography 19, 78–89. https://doi.org/10.5670/oceanog.2006.92
 
 Fennel, W., Neumann, T., 1996. The mesoscale variability of nutrients and plankton as seen in a coupled model. Deutsche Hydrographische Zeitschrift 48, 49–71. https://doi.org/10.1007/BF02794052
+
+
 
 Zotero citation format:
 Elsevier - Harvard (with titles)
