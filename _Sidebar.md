@@ -1,6 +1,6 @@
-[[Home]]
+[[Wiki Home|Home]]
 
-Examples & Scenarios
+# Examples & Scenarios
 1. [[fabm0d: GOTM with NPZD]]
     - [[Compiling the fabm0d Binary: GOTM NPZD]]  
     - [[Model Inputs and Test Run: GOTM NPZD]]  
@@ -18,7 +18,7 @@ Examples & Scenarios
 6. [[test|title: test and test]]
 7. [[test|title test + test]]
 
-Operating Environment
+# Operating Environment
 - [[Shell and Operating System]]
 - [[Required Software and Useful Tools]]
 - [[More About CMake]]
