@@ -1,10 +1,3 @@
-Operating Environment
-- [[Shell and Operating System]]
-- [[Required Software and Useful Tools]]
-- [[More About CMake]]
-- [[Capturing Output Logs and Messages]]
-
-SchmExamples & Scenarios
 Examples & Scenarios
 1. [[fabm0d: GOTM with NPZD]]
     - [[Compiling the fabm0d Model Binary]]
@@ -18,6 +11,12 @@ Examples & Scenarios
 5. [[FVCOM with ERSEM]]
 6. [[test|title: test and test]]
 7. [[test|title test + test]]
+
+Operating Environment
+- [[Shell and Operating System]]
+- [[Required Software and Useful Tools]]
+- [[More About CMake]]
+- [[Capturing Output Logs and Messages]]
 
 Plotting & Exploring Output
 1. CLI tools
