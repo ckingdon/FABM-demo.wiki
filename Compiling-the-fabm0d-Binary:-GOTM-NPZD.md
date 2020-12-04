@@ -1,4 +1,5 @@
 ### Create Directory Tree
+
 ```
 [~]$ mkdir fabm-demo
 [~]$ mkdir -p fabm-demo/git
@@ -6,11 +7,13 @@
 [~]$ mkdir -p fabm-demo/git/gotm
 [~]$ mkdir -p fabm-demo/build/fabm0d
 ```
+
 ### Clone FABM and GOTM github repositories into their respective directories:
 ```
 [~]$ git clone https://github.com/fabm-model/fabm.git fabm-demo/git/fabm/
 [~]$ git clone https://github.com/gotm-model/code.git fabm-demo/git/gotm/
 ```
+
 ### Configure Model Software with CMake
 note: [[cmake3|Required Software and Useful Tools#CMake3]] is required
 ```
