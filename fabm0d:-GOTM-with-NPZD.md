@@ -1,8 +1,8 @@
 
-hydrodynamic model: [GOTM](https://gotm.net/portfolio/) and [code](https://github.com/gotm-model/code)  
-biogeochemical model: [NPZD](https://github.com/fabm-model/fabm/blob/master/src/models/gotm/npzd.F90)  
+hydrodynamic model: [GOTM](https://gotm.net/portfolio/) and [GOTM code](https://github.com/gotm-model/code)  
+biogeochemical model: [NPZD code](https://github.com/fabm-model/fabm/blob/master/src/models/gotm/npzd.F90)  
 
-In this scenario GOTM ([Burchard et al. 1999](References)) is the **host** model, and NPZD is a built-in generic NPZD biogeochemical model ([Fennel & Neumann 1996, Burchard et al. 2005](References)). The binary executable fabm0d will be created.
+In this scenario GOTM ([[Burchard et al. 1999|References]]) is the **host** model, and NPZD is a built-in generic NPZD biogeochemical model ([[Fennel & Neumann 1996, Burchard et al. 2005|References]]). The binary executable fabm0d will be created.
 
 * [[Compiling the fabm0d Binary: GOTM NPZD]]  
 * [[Model Inputs and Test Run: GOTM NPZD]]  
