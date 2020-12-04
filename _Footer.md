@@ -1,1 +1,1 @@
-If you find something that requires further explanation, feel free to contact me (Clayton) directly, or post comments via the [issues](https://github.com/NOAA-GLERL/FABM-tutorial/issues) page.
+If you require further explanation regarding anything in this repo then please feel free to contact me (Clayton) directly, or post comments via the [issues](https://github.com/NOAA-GLERL/FABM-tutorial/issues) page.
