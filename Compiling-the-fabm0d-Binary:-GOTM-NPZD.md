@@ -6,6 +6,14 @@
 [~]$ mkdir -p fabm-demo/git/fabm
 [~]$ mkdir -p fabm-demo/git/gotm
 [~]$ mkdir -p fabm-demo/build/fabm0d
+
+[~/fabm-demo]$ tree -L 2
+.                                
+├── build                        
+│   └── fabm0d                   
+├── git                          
+    ├── fabm                     
+    └── gotm                     
 ```
 
 #### clone FABM and GOTM github repositories into their respective directories
