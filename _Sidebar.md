@@ -4,6 +4,7 @@ Operating Environment
 - [[More About CMake]]
 - [[Capturing Output Logs and Messages]]
 
+SchmExamples & Scenarios
 Examples & Scenarios
 1. [[fabm0d: GOTM with NPZD]]
     - [[Compiling the fabm0d Model Binary]]
