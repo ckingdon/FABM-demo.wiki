@@ -14,6 +14,6 @@ generate
 * libraries / executables / custom commands are converted to a set of Makefiles to be executed by `make install`
 
 
-Read more on CMake [here](https://www.aosabook.org/en/cmake.html)  
+Read more on CMake [here](https://www.aosabook.org/en/cmake.html#:~:text=How%20CMake%20Is%20Implemented)  
 Learn about differences between Make and CMake [here](https://stackoverflow.com/questions/25789644/difference-between-using-makefile-and-cmake-to-compile-the-code) and [here](https://prateekvjoshi.com/2014/02/01/cmake-vs-make/)
 
