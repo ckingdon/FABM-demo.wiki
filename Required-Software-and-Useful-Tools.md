@@ -5,9 +5,11 @@ Version 3 or above is required by FABM. Version 3+ is named **`cmake3`** (to dif
 CMake is a build-system generator. It uses its own variables to perform three major tasks in preparing software to be built: stores variables for the build, configures the build framework with those stored variables, and generates the specified build files.
 
 See [[More About CMake]] for more.
+#
 
 ### make install
 Copies required libraries and the binary executable(s) to appropriate locations.
+#
 
 ### ifort
 Located here:
@@ -15,9 +17,11 @@ Located here:
 [~]$ which ifort                                                
 /cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort
 ```
+#
 
 ### gfortran
 Another compiler. Provide details on IEEE_ARITHMETIC agrument.
+#
 
 ### ldd
 Check if dependencies are availabe for a given binary executable.
@@ -34,6 +38,7 @@ Check if dependencies are availabe for a given binary executable.
         libdl.so.2 => /lib64/libdl.so.2 (0x00002aaaab5d0000)          
         /lib64/ld-linux-x86-64.so.2 (0x0000555555554000)              
 ```
+#
 
 ### locate
 Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found.
@@ -49,7 +54,7 @@ Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` 
 /usr/local/lib/libnetcdf.so.13.0.0                        
 ```
 `grep -v home` ignores output that contains 'home' (i.e. don't show files in users' home directories)
-
+#
 
 ### $LD_LIBRARY_PATH
 ```
@@ -62,10 +67,11 @@ Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` 
 /usr/local/lib:/cm/shared/apps/mvapich2/intel/64/2.2rc1/lib:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/compiler/lib/intel64:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/mpi/intel64/lib                            
 ```
 More on library linking [here](https://www.unidata.ucar.edu/support/help/MailArchives/netcdf/msg13001.html) and [here](https://www.hpc.dtu.dk/?page_id=1180)
-
+#
 
 ### R & RStudio
 scripts for plotting output
+#
 
 ### NetCDF tools
 
