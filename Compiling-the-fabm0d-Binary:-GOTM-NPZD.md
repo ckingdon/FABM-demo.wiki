@@ -17,20 +17,22 @@ note: [[cmake3|Required Software and Useful Tools#CMake3]] is required
 [~]$ cd fabm-demo/build/fabm0d
 ```
 note: cmake3 switches/arguments to are case sensitive
-```
-[~/fabm-demo/build/fabm0d]$ cmake3 \
-      ../../git/fabm/src/drivers/0d \
-      -DGOTM_BASE=../../git/gotm \
-      -DCMAKE_Fortran_COMPILER=/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort \
-      2>&1 | tee ../log.cmake3
-```
-What's happening here?
+
+To configure the software in preparation for building ...
 ```
 cmake3 \
       <path to FABM's 0d driver source code> \
       -DGOTM_BASE=<path to GOTM source code> \
       -DCMAKE_Fortran_COMPILER=<path to Intel compiler> \
       2>&1 | tee ../log.filename
+```
+Specifically ...
+```
+[~/fabm-demo/build/fabm0d]$ cmake3 \
+      ../../git/fabm/src/drivers/0d \
+      -DGOTM_BASE=../../git/gotm \
+      -DCMAKE_Fortran_COMPILER=/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort \
+      2>&1 | tee ../log.cmake3
 ```
 See [[Capturing Output Logs and Messages]] for details on `2>&1 | tee`
 
