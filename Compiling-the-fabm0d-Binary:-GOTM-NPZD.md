@@ -1,4 +1,4 @@
-### Create Directory Tree
+#### create directory tree
 
 ```
 [~]$ mkdir fabm-demo
@@ -8,18 +8,18 @@
 [~]$ mkdir -p fabm-demo/build/fabm0d
 ```
 
-### Clone FABM and GOTM github repositories into their respective directories:
+#### clone FABM and GOTM github repositories into their respective directories
 ```
 [~]$ git clone https://github.com/fabm-model/fabm.git fabm-demo/git/fabm/
 [~]$ git clone https://github.com/gotm-model/code.git fabm-demo/git/gotm/
 ```
 
-### Configure Model Software with CMake
+#### configure model software with CMake
 note: [[cmake3|Required Software and Useful Tools#CMake3]] is required
 ```
 [~]$ cd fabm-demo/build/fabm0d
 ```
-note: cmake3 switches/arguments to are case sensitive
+note: cmake3 arguments to are case sensitive
 
 To configure the software in preparation for building ...
 ```
@@ -53,6 +53,7 @@ Follow the direction provided by the error message to update your local GOTM rep
 [~/fabm-demo/git/gotm]$ git submodule update --init --recursive 
 [~/fabm-demo/git/gotm]$ cd ../../build/fabm0d
 ```
+
 Now, re-configure with `cmake3` ...
 ```
 [~/fabm-demo/build/fabm0d]$ cmake3 \
@@ -83,14 +84,14 @@ Note that the default location for the fabm0d binary executable is `$HOME/local/
 This means the binary model executable will be `~/fabm-demo/bin/fabm0d`.
 
 
-### Make and Install to create the ***fabm0d*** binary executable:
+#### use `make install` to create the ***fabm0d*** binary executable
 There is not much to do here .. if there are errors then start troubleshooting.
 
 ```
 make install 2>&1 | tee ../log.make-install
 ```
 
-### Test the binary with the `-h` argument.
+#### test the binary with the `-h` argument
 ```
 [~/fabm-demo/build/fabm0d]$ ../../bin/fabm0d -h                                                                                     
 ../../bin/fabm0d: error while loading shared libraries: libnetcdff.so.6: cannot open shared object file: No such file or directory                                                                                                                        
