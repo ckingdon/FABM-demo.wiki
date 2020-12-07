@@ -1,6 +1,8 @@
 ## fabm/src/drivers/0d/fabm0d.F90
 [`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) ingests the the input files (below), intitializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
 
+This file contains 
+
 #
 #### prepare working directory and inputs
 Make a working directory and create a symbolic link to `fabm0d` in it. Copy input and configuration files from [01-gotm-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/01-gotm-npzd) to this directory. The [FABM-demo zip file](https://github.com/NOAA-GLERL/FABM-demo/archive/main.zip) contains all example data and configuration files.
@@ -19,7 +21,6 @@ lrwxrwxrwx 1   13 Dec  1 20:27 fabm0d -> ../bin/fabm0d
 -rwxr-xr-x 1 1.7K Dec  1 20:25 fabm-gotm-npzd.yaml
 -rwxr-xr-x 1  376 Dec  1 20:20 output.yaml
 -rwxr-xr-x 1  814 Dec  1 22:00 run.nml
-
 ```
 
 #
@@ -103,10 +104,61 @@ The FABM developers provide [further explanation](https://github.com/fabm-model/
 
 #
 #### env_nns_annual.dat
+This file contains hourly observations of the local environment.
+```CONSOLE
+[~/../fabm-demo/gotm-npzd]$ head env_nns_annual.dat && echo .. && tail env_nns_annual.dat 
+1998-01-01 00:00:00     0.0     8.07    35.14
+1998-01-01 01:00:00     0.0     7.89    35.14
+1998-01-01 02:00:00     0.0     7.84    35.14
+1998-01-01 03:00:00     0.0     7.68    35.14
+1998-01-01 04:00:00     0.0     7.51    35.14
+1998-01-01 05:00:00     0.0     7.35    35.14
+1998-01-01 06:00:00     0.0     7.27    35.14
+1998-01-01 07:00:00     0.0     7.54    35.14
+1998-01-01 08:00:00     0.0     7.69    35.14
+1998-01-01 09:00:00     0.3     7.69    35.14
+..
+1998-12-31 15:00:00     0.0     7.46    35.14
+1998-12-31 16:00:00     0.0     7.46    35.14
+1998-12-31 17:00:00     0.0     7.46    35.14
+1998-12-31 18:00:00     0.0     7.46    35.14
+1998-12-31 19:00:00     0.0     7.46    35.14
+1998-12-31 20:00:00     0.0     7.46    35.14
+1998-12-31 21:00:00     0.0     7.46    35.14
+1998-12-31 22:00:00     0.0     7.46    35.14
+1998-12-31 23:00:00     0.0     7.46    35.14
+1999-01-01 00:00:00     0.0     7.46    35.14
+```
 
+Columns 1 and 2 are data and time, respectively. Columns 3, 4, and 5 are shortwave radiation (light), temperature, and salinity.
 
 
 #
 #### output.yaml
+```CONSOLE
+output:
+   title: FABM 0d driver model simulation
+   time_unit: dt
+   time_step: 6
+   variables:
+      - source: *
+#      - source: par
+#      - source: temp
+#      - source: salt
+#      - source: fasham_phy
+#      - source: fasham_zoo
+#      - source: fasham_bac
+#      - source: fasham_det
+#      - source: fasham_nit
+#      - source: fasham_amm
+#      - source: fasham_ldn
+```
 
+`output:` is the ouput NetCDF filename prefix. Change this to `yourfilename:`.
 
+`- source *` indicates that all diagnostic variables should be written to the output NetCDF file. Under `variables:`, comment/uncomment lines to specify desired outputs.
+
+time_unit: can be second hour day month year or dt
+dt is ???
+
+time_step: an integer; represents the number of steps of time unit to skip/keep; number of time_unit between output
