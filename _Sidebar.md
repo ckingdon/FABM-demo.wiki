@@ -1,5 +1,7 @@
 [[Wiki Home|Home]]
 
+[[Preamble]]
+
 **Examples & Scenarios**
 1. [[fabm0d: GOTM with NPZD]]
     - [[Compiling the fabm0d Binary: GOTM NPZD]]
