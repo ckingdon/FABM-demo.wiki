@@ -1,3 +1,5 @@
+up next: [[Outputs: GOTM NPZD]]
+
 ## fabm/src/drivers/0d/fabm0d.F90
 [`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) ingests the the input files (below), intitializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
 
@@ -299,6 +301,5 @@ lrwxrwxrwx 1   13 Dec  4 20:27 fabm0d -> ../bin/fabm0d
 -rwxr-xr-x 1  379 Dec  7 21:28 output.yaml
 -rwxr-xr-x 1  814 Dec  4 22:00 run.nml
 ```
-
-
-
+#
+up next: [[Outputs: GOTM NPZD]]
