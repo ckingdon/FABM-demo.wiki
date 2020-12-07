@@ -1,9 +1,9 @@
 ## fabm/src/drivers/0d/fabm0d.F90
 [`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) ingests the the input files (below), intitializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
 
-This file contains 
-
+This file explains `fabm0d` command usage, inputs, format of the environmental forcing data file, etc. Though it is fortran code, it is fairly obvious where and how inputs are ingested.
 #
+
 #### prepare working directory and inputs
 Make a working directory and create a symbolic link to `fabm0d` in it. Copy input and configuration files from [01-gotm-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/01-gotm-npzd) to this directory. The [FABM-demo zip file](https://github.com/NOAA-GLERL/FABM-demo/archive/main.zip) contains all example data and configuration files.
 
@@ -67,8 +67,8 @@ add_diagnostic_variables=.true.
 /
 ```
 tkref: how much detail is needed here?
-
 #
+
 #### fabm-gotm-npzd.yaml
 [fabm-gotm-npzd.yaml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/fabm-gotm-npzd.yaml) is a YAML-formatted text file that contains the configuration for biogeochemical models to be used. Each biogeochemical model falls immediately beneath the `instances` level and is given an arbitrary name (e.g. `npzd:`). Biogeochemical models are linked to a single host hydrodynamic model, and this very simple example demonstrates how one could parameterize and initialize a `gotm/npzd` model instance.
 ```YAML
@@ -101,8 +101,8 @@ instances:
 Key YAML configuration sections presented in this example are `model`, `parameters`, and `initialization`. Other keywords that can be used include `long_name`, `coupling`, `use`, and `check_conservation`.
 
 The FABM developers provide [further explanation](https://github.com/fabm-model/fabm/wiki/Setting-up-a-simulation) of how and why YAML files are used. More complex YAML model configurations will be explored in subsequent sections of this wiki.
-
 #
+
 #### env_nns_annual.dat
 This file contains hourly observations of the local environment.
 ```CONSOLE
@@ -131,9 +131,8 @@ This file contains hourly observations of the local environment.
 ```
 
 Columns 1 and 2 are data and time, respectively. Columns 3, 4, and 5 are shortwave radiation (light), temperature, and salinity.
-
-
 #
+
 #### output.yaml
 ```CONSOLE
 output:
@@ -154,11 +153,58 @@ output:
 #      - source: fasham_ldn
 ```
 
-`output:` is the ouput NetCDF filename prefix. Change this to `yourfilename:`.
+`output:`
+* is the output filename prefix and will create a NetCDF named `output.nc`
+* change to suit your file naming requirements
+* below, `gotm-npzd:` is used to create `gotm-npzd.nc`
 
-`- source *` indicates that all diagnostic variables should be written to the output NetCDF file. Under `variables:`, comment/uncomment lines to specify desired outputs.
+`- source *`
+* indicates that all diagnostic variables should be written to the output NetCDF file
+* under `variables:`, comment/uncomment lines to specify desired outputs
 
-time_unit: can be second hour day month year or dt
-dt is ???
+`time_unit:`
+* can be second hour day month year or dt
+* dt is ???
 
-time_step: an integer; represents the number of steps of time unit to skip/keep; number of time_unit between output
+`time_step:`
+* integer value that represents the number of steps of time unit to skip/keep
+* number of time units between output
+#
+
+#### `fabm0d` test run
+Warning: if you specify no arguments you may overwrite your output file NetCDF file. The default behaviour for the executable binary `fabm0d` (and perhaps for other compiled hydrodynamic host binaries) is to read default file names and run the model. To see the help message be sure to use the `-h` argument. Default input file names are found in `fabm0d.F90` (see section at top)
+
+```CONSOLE
+[~/../fabm-demo/gotm-npzd]$ ./fabm0d -h
+ ------------------------------------------------------------------------
+ 0D FABM driver (using GOTM infrastructure)
+ FABM version:    unknown (unknown branch)
+ Started on  20201207 210603.465         
+ ------------------------------------------------------------------------
+usage: fabm0d [OPTIONS]
+
+Without further options, fabm0d run using default input filenames.
+
+fabm0d options:
+
+  -h, --help        print usage information and exit
+  -r, --run_nml     namelist file with simualtion settings - default run.nml
+  -y, --yaml file   yaml-formatted file FABM configuration - default fabm.yaml
+```
+
+IMO, it is prudent to explicitly specify arguments rather than accepting default settings whenever possible. Note that `fabm0d` does not allow the user to specified name for `output.yaml` (i.e. it must be named 
+
+```CONSOLE
+[~/../fabm-demo/gotm-npzd]$ head output.yaml
+gotm-npzd:
+   title: FABM 0d driver model simulation
+   time_unit: dt
+   time_step: 6
+   variables:
+      - source: *
+```
+
+```CONSOLE
+[~/../fabm-demo/gotm-npzd]$ ./fabm0d -r run.nml -y fabm-gotm-npzd.yaml 2>&1 | tee log.gotm-npzd
+```
+
