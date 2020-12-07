@@ -1,9 +1,13 @@
+## fabm/src/drivers/0d/fabm0d.F90
+[`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) ingests the the input files (below), intitializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
+
+#
 #### prepare working directory and inputs
 Make a working directory and create a symbolic link to `fabm0d` in it. Copy input and configuration files from [01-gotm-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/01-gotm-npzd) to this directory. The [FABM-demo zip file](https://github.com/NOAA-GLERL/FABM-demo/archive/main.zip) contains all example data and configuration files.
 
 ```console
 [~/fabm-demo]$ mkdir gotm-npzd
-                                        
+
 [~/fabm-demo]$ cd gotm-npzd/
 
 [~/fabm-demo/gotm-npzd]$ ln -s ../bin/fabm0d .
@@ -17,46 +21,11 @@ lrwxrwxrwx 1   13 Dec  1 20:27 fabm0d -> ../bin/fabm0d
 -rwxr-xr-x 1  814 Dec  1 22:00 run.nml
 
 ```
+
 #
-
-#### fabm-gotm-npzd.yaml
-[fabm-gotm-npzd.yaml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/fabm-gotm-npzd.yaml) is a YAML-formatted text file that contains the configuration for biogeochemical models to be used. Each biogeochemical model falls immediately beneath the `instances` level and is given an arbitrary name (e.g. `npzd:`). Biogeochemical models are linked to a single host hydrodynamic model, and this very simple example demonstrates how one could parameterize and initialize a `gotm/npzd` model instance.
-
-
-```YAML
-instances:
-  npzd:
-    model: gotm/npzd
-    parameters:
-      p0: 0.0225       # background phytoplankton concentration (mmol m-3), default = 0.0225
-      z0: 0.0225       # background zooplankton concentration (mmol m-3), default = 0.0225
-      kc: 0.03         # specific light extinction of phytoplankton and detritus (m2 mmol-1), default = 0.03
-      i_min: 25.0      # minimum light intensity in euphotic zone (W m-2), default = 25.0
-      rmax: 1.0        # maximum specific growth rate of phytoplankton (d-1), default = 1.0
-      gmax: 0.2        # maximum specific grazing rate of zooplankton (d-1), default = 0.5
-      iv: 1.1          # Ivlev grazing constant (m3 mmol-1), default = 1.1
-      alpha: 1.35      # half-saturation nutrient concentration for phytoplankton (mmol m-3), default = 0.3
-      rpn: 0.01        # loss rate of phytoplankton to nutrients (d-1), default = 0.01
-      rzn: 0.01        # loss rate of zooplankton to nutrients (d-1), default = 0.01
-      rdn: 0.003       # detritus remineralization rate (d-1), default = 0.003
-      rpdu: 0.02       # phytoplankton mortality in euphotic zone (d-1), default = 0.02
-      rpdl: 0.1        # phytoplankton mortality below euphotic zone (d-1), default = 0.1
-      rzd: 0.02        # zooplankton mortality (d-1), default = 0.02
-      w_p: -1.0        # vertical velocity of phytoplankton (<0 for sinking) (m d-1), default = -1.0
-      w_d: -5.0        # vertical velocity of detritus  (<0 for sinking) (m d-1), default = -5.0
-    initialization:
-      nut: 4.5         # nutrients (mmol m-3)
-      phy: 1e-15       # phytoplankton (mmol m-3)
-      zoo: 1e-15       # zooplankton (mmol m-3)
-      det: 4.5         # detritus (mmol m-3)
-```
-Key YAML configuration sections presented in this example are `model`, `parameters`, and `initialization`. Other keywords that can be used include `long_name`, `coupling`, `use`, and `check_conservation`.
-
-The FABM developers provide [further explanation](https://github.com/fabm-model/fabm/wiki/Setting-up-a-simulation) of how and why YAML files are used. More complex YAML model configurations will be explored in subsequent sections of this wiki.
-#
-
 #### run.nml
-[run.nml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/run.nml) is a text file that follows the fortran namelist syntax convention.
+This text file follows the fortran namelist syntax convention. 
+
 ```FORTRAN
 &model_setup
 title='test'
@@ -97,3 +66,47 @@ add_diagnostic_variables=.true.
 /
 ```
 tkref: how much detail is needed here?
+
+#
+#### fabm-gotm-npzd.yaml
+[fabm-gotm-npzd.yaml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/fabm-gotm-npzd.yaml) is a YAML-formatted text file that contains the configuration for biogeochemical models to be used. Each biogeochemical model falls immediately beneath the `instances` level and is given an arbitrary name (e.g. `npzd:`). Biogeochemical models are linked to a single host hydrodynamic model, and this very simple example demonstrates how one could parameterize and initialize a `gotm/npzd` model instance.
+```YAML
+instances:
+  npzd:
+    model: gotm/npzd
+    parameters:
+      p0: 0.0225       # background phytoplankton concentration (mmol m-3), default = 0.0225
+      z0: 0.0225       # background zooplankton concentration (mmol m-3), default = 0.0225
+      kc: 0.03         # specific light extinction of phytoplankton and detritus (m2 mmol-1), default = 0.03
+      i_min: 25.0      # minimum light intensity in euphotic zone (W m-2), default = 25.0
+      rmax: 1.0        # maximum specific growth rate of phytoplankton (d-1), default = 1.0
+      gmax: 0.2        # maximum specific grazing rate of zooplankton (d-1), default = 0.5
+      iv: 1.1          # Ivlev grazing constant (m3 mmol-1), default = 1.1
+      alpha: 1.35      # half-saturation nutrient concentration for phytoplankton (mmol m-3), default = 0.3
+      rpn: 0.01        # loss rate of phytoplankton to nutrients (d-1), default = 0.01
+      rzn: 0.01        # loss rate of zooplankton to nutrients (d-1), default = 0.01
+      rdn: 0.003       # detritus remineralization rate (d-1), default = 0.003
+      rpdu: 0.02       # phytoplankton mortality in euphotic zone (d-1), default = 0.02
+      rpdl: 0.1        # phytoplankton mortality below euphotic zone (d-1), default = 0.1
+      rzd: 0.02        # zooplankton mortality (d-1), default = 0.02
+      w_p: -1.0        # vertical velocity of phytoplankton (<0 for sinking) (m d-1), default = -1.0
+      w_d: -5.0        # vertical velocity of detritus  (<0 for sinking) (m d-1), default = -5.0
+    initialization:
+      nut: 4.5         # nutrients (mmol m-3)
+      phy: 1e-15       # phytoplankton (mmol m-3)
+      zoo: 1e-15       # zooplankton (mmol m-3)
+      det: 4.5         # detritus (mmol m-3)
+```
+Key YAML configuration sections presented in this example are `model`, `parameters`, and `initialization`. Other keywords that can be used include `long_name`, `coupling`, `use`, and `check_conservation`.
+
+The FABM developers provide [further explanation](https://github.com/fabm-model/fabm/wiki/Setting-up-a-simulation) of how and why YAML files are used. More complex YAML model configurations will be explored in subsequent sections of this wiki.
+
+#
+#### env_nns_annual.dat
+
+
+
+#
+#### output.yaml
+
+
