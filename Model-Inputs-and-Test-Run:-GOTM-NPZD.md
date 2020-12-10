@@ -69,6 +69,9 @@ add_diagnostic_variables=.true.
 /
 ```
 tkref: how much detail is needed here?
+`dt` time step for integration in seconds
+
+
 #
 
 #### fabm-gotm-npzd.yaml
@@ -166,7 +169,8 @@ output:
 
 `time_unit:`
 * can be second hour day month year or dt
-* dt is ???
+* in `run.nml`, `dt` is time step for integration in seconds
+* my guess is that if `time_unit: dt` here then the value for dt from run.nml is used for time_unit, but not sure???
 
 `time_step:`
 * integer value that represents the number of steps of time unit to skip/keep
