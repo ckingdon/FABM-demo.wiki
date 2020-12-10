@@ -61,52 +61,55 @@ To view only the variable names and units:
 #
 
 #### use R / RStudio to view NetCDF
-The `ncdf4` library is used in this R script (contributed by Mark Rowe) to read and plot variables from gotm-npzd.nc.
+The `ncdf4` library is used in this R script to read and plot variables from gotm-npzd.nc.
 
 ```Rscript
 # based on sample code from Mark Rowe and https://www.r-bloggers.com/2016/08/a-netcdf-4-in-r-cheatsheet/
 
-# library for reading NetCDF files
+# NetCDF library
 require(ncdf4)
 
 # setup working environment and read NetCDF file
 setwd("~/projects/fabm-demo/gotm-npzd/varplots")
 ncfn = "~/projects/fabm-demo/gotm-npzd/gotm-npzd.nc"
-nc = nc_open(ncfn, readunlim = FALSE) # read NetCDF file into R variable 'nc'
+nc = nc_open(ncfn, readunlim = FALSE) # read NetCDF file into R object 'nc'
 
-# get some details about NetCDF file
-print(nc)  # show all attributes; could write this to file
-attributes(nc)$names # global attributes "names"
-names(nc$var) # list variables available in nc
+# get details about NetCDF file
+print(nc)  # show all attributes
+nc$nvars # number of variables
+nc$ndims # number of dimensions
+nc$dim$time$len # dimension of time variable
+names(nc$var) # list variables in nc
 
-# details on npzd_nut
+# details on npzd_nut variable
 nc$var$npzd_nut$name
 nc$var$npzd_nut$longname
 nc$var$npzd_nut$units
 
 # make array of dates in POSIX format
-# env_nns_annual.dat starts at 1999-01-01 00:00:00 and has record for each hour until 1999-01-01 00:00:00
+# env_nns_annual.dat started at 1999-01-01 00:00:00 and has record for each hour until 1999-01-01 00:00:00
 seconds = ncvar_get(nc, "time") # time in NetCDF is in seconds
 date = as.POSIXct("1998-01-01", tz="GMT") + seconds # add POSIX prefix to date array to make proper dates
 
 # plot single variable
 var = "npzd_phy"
-#var = "total_nitrogen_calculator_result"
 vunits = ncatt_get(nc,var,"units")
 vunits = vunits$value
 values = ncvar_get(nc,var, start = c(1,1,1), count=c(1,1,-1))
-plot(date,values,type="l",main=var,xlab="month",ylab=paste(var,vunits,sep=' '))
+plot(date,values,type="l",main=var,ylab=paste(var,'[',vunits,']',sep=' '))
 
-# loop to plot all variables
+# loop: plot all variables
 varnames = names(nc$var) # get variables from nc
 par(ask=TRUE) # setting for "Hit <Return> to see next plot"
 for(ni in 1:length(varnames)){
   
   var = varnames[ni]
   values = ncvar_get(nc, var, start=c(1,1,1), count=c(1,1,-1))
+  vunits = ncatt_get(nc,var,"units"); vunits = vunits$value
   
-  #png(file=paste0(var,".png"), width=4, height=4, units="in", pointsize = 10, res=300) # uncomment to create .png file
-  plot(date, values, type="l", main=var)
+  # uncomment png() and graphics.off() to create .png file
+  #png(file=paste0(var,".png"), width=4, height=4, units="in", pointsize = 10, res=300) 
+  plot(date,values,type="l",main=var,ylab=paste(var,'[',vunits,']',sep=' '))
   #graphics.off() # uncomment to create .png file
 }
 
