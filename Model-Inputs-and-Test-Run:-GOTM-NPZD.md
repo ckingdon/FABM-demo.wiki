@@ -69,13 +69,13 @@ add_diagnostic_variables=.true.
 /
 ```
 tkref: how much detail is needed here?
-`&model_setup` and `&environment` namelists are read by `./fabm/src/drivers/0d/fabm0d.F90`
-`&output` namelist is read by `/fabm/src/drivers/0d/output.F90`
-`swr` is shortwave radiation
-`dt` is time step for integration in seconds
-`ode_method` is used by `gotm/src/util/ode_solvers.F90` to specify Ordinary Differential Equation methodt
-though output.dat is not created, you must provide value for `output_file` or model will error out
-changing `nsave` appears to have no affect on output NetCDF file (i.e. file size and number of records in NetCDF does not change)
+* `&model_setup` and `&environment` namelists are read by `./fabm/src/drivers/0d/fabm0d.F90`
+* `&output` namelist is read by `/fabm/src/drivers/0d/output.F90`
+* `swr` is shortwave radiation
+* `dt` is time step for integration in seconds
+* `ode_method` is used by `gotm/src/util/ode_solvers.F90` to specify Ordinary Differential Equation methodt
+* though output.dat is not created, you must provide value for `output_file` or model will error out
+* changing `nsave` appears to have no affect on output NetCDF file (i.e. file size and number of records in NetCDF does not change)
 #
 
 #### fabm-gotm-npzd.yaml
