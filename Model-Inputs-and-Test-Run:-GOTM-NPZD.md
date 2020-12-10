@@ -70,8 +70,7 @@ add_diagnostic_variables=.true.
 ```
 tkref: how much detail is needed here?
 `dt` time step for integration in seconds
-
-
+`ode_method` is used in `gotm/src/util/ode_solvers.F90`
 #
 
 #### fabm-gotm-npzd.yaml
