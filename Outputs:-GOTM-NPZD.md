@@ -5,7 +5,7 @@ To view all information about the header for NetCDF file named gotm-npzd.nc:
 ```CONSOLE
 [~/../fabm-demo/gotm-npzd]$ ncdump -h gotm-npzd.nc | less
 ```
-To view only the variable names and units using some shell commands:
+To view only the variable names and units:
 ```CONSOLE
 [~/../fabm-demo/gotm-npzd]$ ncdump -h gotm-npzd.nc | grep -A 2 --no-group-separator "(.*) ;$"
 
