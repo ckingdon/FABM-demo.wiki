@@ -1,4 +1,4 @@
-#### gotm-npzd.nc metadata and variables
+### view gotm-npzd.nc metadata in command shell
 Use `ncdump` to view the NetCDF header and view variable names, units, etc.
 
 To view all information about the header for NetCDF file named gotm-npzd.nc:
@@ -60,7 +60,7 @@ To view only the variable names and units:
 ```
 #
 
-#### use R / RStudio to view NetCDF
+### use R / RStudio to view NetCDF variables
 The `ncdf4` library is used in this R script to read and plot variables from gotm-npzd.nc.
 
 ```Rscript
@@ -107,7 +107,7 @@ for(ni in 1:length(varnames)){
   values = ncvar_get(nc, var, start=c(1,1,1), count=c(1,1,-1))
   vunits = ncatt_get(nc,var,"units"); vunits = vunits$value
   
-  # uncomment png() and graphics.off() to create .png file
+  # uncomment png() and graphics.off() to create .png files
   #png(file=paste0(var,".png"), width=4, height=4, units="in", pointsize = 10, res=300) 
   plot(date,values,type="l",main=var,ylab=paste(var,'[',vunits,']',sep=' '))
   #graphics.off() # uncomment to create .png file
