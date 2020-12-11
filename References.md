@@ -1,4 +1,5 @@
-Many of the papers listed here can be found in the repo's (refernces directory)[https://github.com/NOAA-GLERL/FABM-demo/tree/main/referencePDFs]
+Zotero citation format is "Elsevier - Harvard (with titles)". PDFs for many of the papers listed here can be found in the repo's [refernces directory](https://github.com/NOAA-GLERL/FABM-demo/tree/main/referencePDFs).
+#
 
 Bruggeman, J., Bolding, K., 2014. A general framework for aquatic biogeochemical models. Environmental Modelling & Software 61, 249–265. https://doi.org/10.1016/j.envsoft.2014.04.002
 
@@ -14,6 +15,4 @@ Fennel, W., Neumann, T., 1996. The mesoscale variability of nutrients and plankt
 
 
 
-Zotero citation format:
-Elsevier - Harvard (with titles)
 
