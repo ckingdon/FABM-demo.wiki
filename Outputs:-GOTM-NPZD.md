@@ -116,3 +116,8 @@ for(ni in 1:length(varnames)){
 par(ask=FALSE) # disable "Hit <Return> to see next plot"
 ```
 #
+
+#### example output: npzd_phy.png
+file is [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_phy.png)
+<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_phy.png" width="500">
+
