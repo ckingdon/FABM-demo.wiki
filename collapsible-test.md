@@ -11,3 +11,17 @@ print("hello world!")
 
 </p>
 </details>
+
+
+```python
+CLICK ME</summary>
+<p>
+
+print("hello world!")
+<details><summary>function(doessomething)
+  more
+  more
+</p>
+</details>
+```
+
