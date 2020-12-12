@@ -65,8 +65,107 @@ This will create a preprocessor macro-expanded version of `npzd.F90` named `npzd
 `-I` is used to point to the directories that hold the `.h` files referenced by `npzd.F90`. 
 #
 
+#### /git/fabm/include/fabm.h
+Here are some macros that are used in `npzd.F90` as they are defined by `fabm.h`:
+
+```C
+#define _ARGUMENTS_INTERIOR_ cache
+...
+! For BGC models: FABM arguments to routines implemented by biogeochemical models.
+#define _ARGUMENTS_DO_ _ARGUMENTS_INTERIOR_
+...
+! For BGC models: read/write variable access.
+#define _GET_(variable,target) target = cache%read _INDEX_SLICE_PLUS_1_(variable%index)
+...
+#define _ADD_(variable,value) cache%write _INDEX_SLICE_PLUS_1_(variable%sum_index) = cache%write _INDEX_SLICE_PLUS_1_(variable%sum_index) + (value)
+...
+! For BGC models: Expressions for setting space-dependent FABM variables defined on the full spatial domain.
+#define _ADD_SOURCE_(variable,value) _ADD_(variable%sms,(value)*self%rdt__)
+```
+
+`_ARGUMENTS_DO_` expands to `_ARGUMENTS_INTERIOR_`  
+`_ARGUMENTS_INTERIOR_` expands to `cache`  
+
+`_GET_(variable,target) target` expands to `cache%read _INDEX_SLICE_PLUS_1_(variable%index)`  
+
+`_ADD_SOURCE_(variable,value)` expands to ` _ADD_(variable%sms,(value)*self%rdt__)`  
+
+`_ADD_(variable,value)` expands to `cache%write _INDEX_SLICE_PLUS_1_(variable%sum_index) = cache%write _INDEX_SLICE_PLUS_1_(variable%sum_index) + (value)`  
+
+**`cache`** is an array of biogeochemial state variables + environmental conditions in a given "cell" with dimensions dictated by the hydrodynamic host model (0D: aquarium, 1D: vertical column, 3D: XYZ)
+
+All of this is only to explain that in order to better understand functions and subroutines like `do()`, it is helpful to track macros through the referenced `.h` files. This is made significantly easier by using the `fpp` command explained above.  
+#
+
+#### use diff to compare npzd.F90 and npzd_fpp.F90
+`|` character marks lines that are different between the two files. Both files are shown in sections below for better readability. Preprocessor variables are `_IN_ALL_CAPS_`.
+
+```FORTRAN
+[~/../models/gotm]$ diff -W 140 -y npzd.F90 npzd_fpp.F90
+
+subroutine do(self, _ARGUMENTS_DO_)                               |     subroutine do(self, cache)                                       
+   class (type_gotm_npzd), intent(in) :: self                              class (type_gotm_npzd), intent(in) :: self                    
+   _DECLARE_ARGUMENTS_DO_                                         |        type (type_interior_cache),intent(inout) :: cache;            
+                                                                                                                                         
+   real(rk)            :: n, p, z, d, par, I_0                             real(rk)            :: n, p, z, d, par, I_0                   
+   real(rk)            :: iopt, rpd, primprod, g, dn                       real(rk)            :: iopt, rpd, primprod, g, dn             
+   real(rk), parameter :: secs_pr_day = 86400.0_rk                         real(rk), parameter :: secs_pr_day = 86400.0_rk               
+                                                                                                                                         
+   ! Enter spatial loops (if any)                                 |  ! Enter spatial loops (if any)                                      
+   _LOOP_BEGIN_                                                   |                                                                      
+                                                                                                                                         
+      ! Retrieve current (local) state variable values.           |  ! Retrieve current (local) state variable values.                   
+      _GET_(self%id_n,n) ! nutrient                               |           n = cache%read (self%id_n%index) ! nutrient                
+      _GET_(self%id_p,p) ! phytoplankton                          |           p = cache%read (self%id_p%index) ! phytoplankton           
+      _GET_(self%id_z,z) ! zooplankton                            |           z = cache%read (self%id_z%index) ! zooplankton             
+      _GET_(self%id_d,d) ! detritus                               |           d = cache%read (self%id_d%index) ! detritus                
+                                                                  |                                                                      
+      ! Retrieve current environmental conditions.                |  ! Retrieve current environmental conditions.                        
+      _GET_(self%id_par,par)          ! local photosynthetically  |           par = cache%read (self%id_par%index)          ! local photo
+      _GET_SURFACE_(self%id_I_0,I_0)  ! surface photosyntheticall |           I_0 = cache%read_hz (self%id_I_0%horizontal_index)  ! surfa
+                                                                                                                                         
+      ! Light acclimation formulation based on surface light inte |  ! Light acclimation formulation based on surface light intensity.   
+      iopt = max(0.25*I_0,self%I_min)                                         iopt = max(0.25*I_0,self%I_min)                            
+                                                                                                                                         
+      ! Loss rate of phytoplankton to detritus depends on local l |  ! Loss rate of phytoplankton to detritus depends on local light inte
+      if (par >= self%I_min) then                                             if (par >= self%I_min) then                                
+         rpd = self%rpdu                                                         rpd = self%rpdu                                         
+      else                                                                    else                                                       
+         rpd = self%rpdl                                                         rpd = self%rpdl                                         
+      end if                                                                  end if                                                     
+                                                                                                                                         
+      ! Define some intermediate quantities that will be reused m |  ! Define some intermediate quantities that will be reused multiple t
+      primprod = fnp(self%rmax, self%alpha, n, p + self%p0, par,              primprod = fnp(self%rmax, self%alpha, n, p + self%p0, par, 
+      g = fpz(self%gmax, self%iv, p, z + self%z0)                             g = fpz(self%gmax, self%iv, p, z + self%z0)                
+      dn = - primprod + self%rpn*p + self%rzn*z + self%rdn*d                  dn = - primprod + self%rpn*p + self%rzn*z + self%rdn*d     
+                                                                                                                                         
+      ! Set temporal derivatives                                  |  ! Set temporal derivatives                                          
+      _ADD_SOURCE_(self%id_n,dn)                                  |           cache%write (self%id_n%sms%sum_index) = cache%write (self%i
+      _ADD_SOURCE_(self%id_p,primprod - g - self%rpn*p - rpd*p)   |           cache%write (self%id_p%sms%sum_index) = cache%write (self%i
+      _ADD_SOURCE_(self%id_z,g - self%rzn*z - self%rzd*z)         |           cache%write (self%id_z%sms%sum_index) = cache%write (self%i
+      _ADD_SOURCE_(self%id_d,rpd*p + self%rzd*z - self%rdn*d)     |           cache%write (self%id_d%sms%sum_index) = cache%write (self%i
+                                                                  |                                                                      
+      ! If an externally maintained DIC pool is present, change t |  ! If an externally maintained DIC pool is present, change the DIC po
+      ! the change in nutrients (assuming constant C:N ratio)     |  ! the change in nutrients (assuming constant C:N ratio)             
+      if (_AVAILABLE_(self%id_dic)) _ADD_SOURCE_(self%id_dic,self |           if (self%id_dic%index/=-1) cache%write (self%id_dic%sms%sum
+                                                                  |                                                                      
+      ! Export diagnostic variables                               |  ! Export diagnostic variables                                       
+      _SET_DIAGNOSTIC_(self%id_dPAR,par)                          |           cache%write (self%id_dPAR%write_index) = par               
+      _SET_DIAGNOSTIC_(self%id_PPR,primprod*secs_pr_day)          |           cache%write (self%id_PPR%write_index) = primprod*secs_pr_da
+      _SET_DIAGNOSTIC_(self%id_NPR,(primprod - self%rpn*p)*secs_p |           cache%write (self%id_NPR%write_index) = (primprod - self%rp
+                                                                                                                                         
+   ! Leave spatial loops (if any)                                 |  ! Leave spatial loops (if any)                                      
+   _LOOP_END_                                                     |                                                                      
+end subroutine do                                                       end subroutine do                                                
+```
+#
+
+
 #### npzd.F90
-The "do()" subroutine does much of the model work. It performs the flux calculations described in Burchard et al 2005, and subsequently writes them to the output NetCDF file for each time step. The preprocessor variables are `_IN_ALL_CAPS_`.
+The "do()" subroutine does much of the model work. It performs the flux calculations described in Burchard et al 2005, and subsequently writes results from each time step to the output NetCDF.
+
+<details><summary>click to see npzd.F90</summary>
+<p>
 
 ```FORTRAN
 subroutine do(self, _ARGUMENTS_DO_)
@@ -124,42 +223,17 @@ subroutine do(self, _ARGUMENTS_DO_)
    _LOOP_END_
 end subroutine do
 ```
-#
 
-#### /git/fabm/include/fabm.h
-Here are some macros that are used in `npzd.F90` as they are defined by `fabm.h`:
+</p>
+</details>
 
-```C
-#define _ARGUMENTS_INTERIOR_ cache
-...
-! For BGC models: FABM arguments to routines implemented by biogeochemical models.
-#define _ARGUMENTS_DO_ _ARGUMENTS_INTERIOR_
-...
-! For BGC models: read/write variable access.
-#define _GET_(variable,target) target = cache%read _INDEX_SLICE_PLUS_1_(variable%index)
-...
-#define _ADD_(variable,value) cache%write _INDEX_SLICE_PLUS_1_(variable%sum_index) = cache%write _INDEX_SLICE_PLUS_1_(variable%sum_index) + (value)
-...
-! For BGC models: Expressions for setting space-dependent FABM variables defined on the full spatial domain.
-#define _ADD_SOURCE_(variable,value) _ADD_(variable%sms,(value)*self%rdt__)
-```
-
-`_ARGUMENTS_DO_` expands to `_ARGUMENTS_INTERIOR_`  
-`_ARGUMENTS_INTERIOR_` expands to `cache`  
-
-`_GET_(variable,target) target` expands to `cache%read _INDEX_SLICE_PLUS_1_(variable%index)`  
-
-`_ADD_SOURCE_(variable,value)` expands to ` _ADD_(variable%sms,(value)*self%rdt__)`  
-
-`_ADD_(variable,value)` expands to `cache%write _INDEX_SLICE_PLUS_1_(variable%sum_index) = cache%write _INDEX_SLICE_PLUS_1_(variable%sum_index) + (value)`  
-
-**`cache`** is an array of biogeochemial state variables + environmental conditions in a given "cell" with dimensions dictated by the hydrodynamic host model (0D: aquarium, 1D: vertical column, 3D: XYZ)
-
-All of this is only to explain that in order to better understand functions and subroutines like `do()`, it is helpful to track macros through the referenced `.h` files. This is made significantly easier by using the `fpp` command explained above.  
 #
 
 #### npzd_fpp.F90: macro-expanded
 Preprocessor macros in `npzd.F90` above are expanded here. 
+
+<details><summary>click to see npzd_fpp.F90</summary>
+<p>
 
 ```FORTRAN
 subroutine do(self, cache)
@@ -217,6 +291,10 @@ subroutine do(self, cache)
    
 end subroutine do
 ```
+
+</p>
+</details>
+
 #
 
 
