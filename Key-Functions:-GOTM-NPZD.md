@@ -1,3 +1,7 @@
+
+***tkref: add section on /drivers/fabm0d.F90 showing where env_nns_annual.data fields are identified and read***
+
+
 The NPZD biogeochemical model [Burchard et al, 2005](References) demonstrated here is included with FABM. A brief description can be found in the comments at the top of `npzd.F90`.
 
 The model considers four state variables (nutrients, phytoplankton, zooplankton, detritus) while considering nutrient availability (nutrient uptake by phytoplankton), light availability, grazing of zooplankton on phytoplankton, phytoplankton excretion, zooplankton excretion, remineralization of detritus to nutrients, phytoplankton mortality, and zooplankton mortality (eqs 28-35, respectively).
