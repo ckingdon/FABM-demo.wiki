@@ -8,14 +8,11 @@
     - [[Model Inputs and Test Run: GOTM NPZD]]
     - [[Outputs: GOTM NPZD]]
     - [[Key Functions: GOTM NPZD]]
-
-
 2. [[fabm0d: GOTM with NPZD and Carbonate]]
-    - [[Compiling the fabm0d Binary: GOTM NPZD CO3]]
-    - [[Model Inputs and Test Run: GOTM NPZD CO3]]
-    - [[Key Functions: GOTM NPZD CO3]]
+    - [[Model Inputs: GOTM NPZD CO3]]
+    - [[Key Functions and Coupling: GOTM NPZD CO3]]
     - [[Outputs: GOTM NPZD CO3]]
-3. 
+3. [[fabm0d: ERSEM with NPZD]]
 4. [[FVCOM with ERSEM]]
 7. [[test|title test + test]]
 
