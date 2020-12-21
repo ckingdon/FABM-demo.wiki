@@ -1,9 +1,11 @@
 up next: [[Outputs: GOTM NPZD]]
 
 ## fabm/src/drivers/0d/fabm0d.F90
-[`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) ingests the the input files (below), intitializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
+[`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) reads the the input files (below), initializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
 
 This file explains `fabm0d` command usage, inputs, format of the environmental forcing data file, etc. Though it is fortran code, it is fairly obvious where and how inputs are ingested.
+
+_**Note:**_ The `fabm0d` binary uses the configuration files listed below (run.nml, fabm-gotm-npzd.yaml, input.yaml [not here yet], output.yaml). [Setting up a simulation with FABM support](https://github.com/fabm-model/fabm/wiki/GOTM#setting-up-a-simulation-with-fabm-support) implies that you need to create and use a `gotm.yaml` file. I believe this is only the case if running a biogeochemical model via the `gotm` binary (i.e. for 1D models; not the `fabm0d` binary). It appears that the `famb0d.F90` approach for handling configuration is based on a past version of GOTM and `gotm.F90`.
 #
 
 #### prepare working directory and inputs
@@ -46,7 +48,7 @@ repair_state=.false.
 ! ------------------------------------------------------------------
 
 &environment
-env_file='env_nns_annual.dat'
+env_file='env_nns_annual.dat' ! ignored if using input.yaml
 swr_method=0
 albedo_correction=.true.
 latitude=54.0
@@ -60,8 +62,8 @@ apply_self_shading=.false.
 
 &output
 output_format=1
-output_format=2
-output_file='output.dat'
+output_format=2 ! can't find difference between 1 and 2
+output_file='output.dat' ! ignored if using output.yaml
 nsave=6
 add_environment=.true.
 add_conserved_quantities=.false.
