@@ -64,7 +64,7 @@ apply_self_shading=.false.
 
 &output
 output_format=1
-output_format=2 ! can't find difference between 1 and 2
+output_format=2          ! can't find explanation of difference between 1 and 2
 output_file='output.dat' ! ignored if using output.yaml
 nsave=6
 add_environment=.true.
