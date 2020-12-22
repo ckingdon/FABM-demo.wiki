@@ -14,7 +14,7 @@
     - [[Outputs: GOTM NPZD CO3]]
 3. [[fabm0d: ERSEM with NPZD]]
 4. [[1D: GOTM with ERSEM in a water column]]
-    - [[GOTM cross walk: input.yaml, output.yaml, run.nml to gotm.yaml]]
+    - [[GOTM configuration: cross-walk to gotm.yaml from input.yaml, output.yaml, run.nml]]
 5. [[FVCOM with ERSEM]]
 6. [[test|title test + test]]
 
