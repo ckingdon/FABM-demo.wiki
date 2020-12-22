@@ -1,3 +1,8 @@
+required files: `<fabm-model-config>.yaml`, `run.nml`, `input.yaml`, `output.yaml`, `env_nns_annual.dat`, `wind.dat`
+
+
+
+
 input.yaml
 used to prescribe variable inputs for biogeochemical models (depth-dependent or -independent)
 
