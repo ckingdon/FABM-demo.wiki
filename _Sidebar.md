@@ -13,8 +13,10 @@
     - [[Key Functions and Coupling: GOTM NPZD CO3]]
     - [[Outputs: GOTM NPZD CO3]]
 3. [[fabm0d: ERSEM with NPZD]]
-4. [[FVCOM with ERSEM]]
-7. [[test|title test + test]]
+4. [[1D: GOTM with ERSEM in a water column]]
+    - [[GOTM cross walk: input.yaml, output.yaml, run.nml to gotm.yaml]]
+5. [[FVCOM with ERSEM]]
+6. [[test|title test + test]]
 
 **Operating Environment**
 - [[Shell and Operating System]]
