@@ -2,9 +2,9 @@
 ***tkref: add section on /drivers/fabm0d.F90 showing where env_nns_annual.data fields are identified and read***
 
 
-The NPZD biogeochemical model [Burchard et al, 2005](References) demonstrated here is included with FABM. A brief description can be found in the comments at the top of `npzd.F90`.
+The NPZD biogeochemical model ([Burchard et al, 2005](References)) demonstrated here is included with FABM. A brief description can be found in the comments at the top of `npzd.F90`.
 
-The model considers four state variables (nutrients, phytoplankton, zooplankton, detritus) while considering nutrient availability (nutrient uptake by phytoplankton), light availability, grazing of zooplankton on phytoplankton, phytoplankton excretion, zooplankton excretion, remineralization of detritus to nutrients, phytoplankton mortality, and zooplankton mortality (eqs 28-35, respectively).
+The model employs four state variables (nutrients, phytoplankton, zooplankton, detritus) while considering nutrient availability (nutrient uptake by phytoplankton), light availability, grazing of zooplankton on phytoplankton, phytoplankton excretion, zooplankton excretion, remineralization of detritus to nutrients, phytoplankton mortality, and zooplankton mortality (eqs 28-35, respectively).
 #
 
 #### general notes FABM biogeochemical models
@@ -69,7 +69,7 @@ This will create a preprocessor macro-expanded version of `npzd.F90` named `npzd
 `-I` is used to point to the directories that hold the `.h` files referenced by `npzd.F90`. 
 #
 
-#### /git/fabm/include/fabm.h
+#### fabm/include/fabm.h
 Here are some macros that are used in `npzd.F90` as they are defined by `fabm.h`:
 
 ```C
