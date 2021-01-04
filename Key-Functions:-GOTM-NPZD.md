@@ -7,7 +7,7 @@ The NPZD biogeochemical model ([Burchard et al, 2005](References)) demonstrated 
 The model employs four state variables (nutrients, phytoplankton, zooplankton, detritus) while considering nutrient availability (nutrient uptake by phytoplankton), light availability, grazing of zooplankton on phytoplankton, phytoplankton excretion, zooplankton excretion, remineralization of detritus to nutrients, phytoplankton mortality, and zooplankton mortality (eqs 28-35, respectively).
 #
 
-#### general notes FABM biogeochemical models
+#### general notes on FABM biogeochemical models
 * biogeochemical models are listed in each respective research group’s `*_model_library.F90` file
 * the group's model code files are contained in their directory
 ```COLSOLE
@@ -23,8 +23,9 @@ gotm/
 * GOTM is an exception: it is a hydrodynamic host model, but it is tied to several FABM built-in models, including NPZD
 * preprocessor populates .F90
 * `#include fabm_driver.h` points to `fabm.h`
-* "do" subroutines contain a spatial loop wrapper; this is used when physical host model has higher dimension than 0D aquarium
-* most biogeochemical models are structured similarly to `npzd.F90` in that they have subroutines and functions that do the work, handle source and sink terms (production and destruction), and calculate fluxes between state variables
+* "do" subroutines contain a spatial wrapper loop; this is used when the physical host model has higher dimension than the 0D aquarium scenario
+* most biogeochemical models are structured similarly to `npzd.F90` in that they have subroutines and functions that do the work, handle source and sink terms (production and destruction matrices), and calculate fluxes between state variables
+
 ```FORTRAN
 subroutine initialize(self, configunit)
   ! sets initial conditions for model(s) by
@@ -49,7 +50,7 @@ More details below ...
 #
 
 #### fabm-gotm-npzd.yaml
-[Burchard et al, 2005](References) show the `parameters:` section of fabm-gotm-npzd.yaml in Table 4 and the `initialization:` section sets the initial concentrations of the four state variables listed in Table 3.
+The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model Inputs and Test Run: GOTM NPZD#fabm-gotm-npzdyaml]] are described in [Burchard et al, 2005](References). Table 3 describes the `initialization:` block where the initial concentrations of the four state variables are set. Table 4 describes the `parameters:` block that sets empirical constants for the model.
 #
 
 #### fabm/src/models/gotm/npzd.F90
