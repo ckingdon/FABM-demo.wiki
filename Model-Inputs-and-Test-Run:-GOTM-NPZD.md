@@ -111,9 +111,9 @@ instances:
       zoo: 1e-15       # zooplankton (mmol m-3)
       det: 4.5         # detritus (mmol m-3)
 ```
-Key YAML configuration sections presented in this example are `model`, `parameters`, and `initialization`. Other keywords that can be used include `long_name`, `coupling`, `use`, and `check_conservation`.
+Key YAML configuration sections presented in this example are `model`, `parameters`, and `initialization`. Other possible keywords include `long_name`, `coupling`, `use`, and `check_conservation`.
 
-The FABM developers provide [further explanation](https://github.com/fabm-model/fabm/wiki/Setting-up-a-simulation) of how and why YAML files are used. More complex YAML model configurations will be explored in subsequent sections of this wiki.
+The FABM developers provide [further explanation](https://github.com/fabm-model/fabm/wiki/Setting-up-a-simulation) of how and why YAML files are used. More complex YAML model configurations will be explored in subsequent model scenarios.
 #
 
 #### env_nns_annual.dat
