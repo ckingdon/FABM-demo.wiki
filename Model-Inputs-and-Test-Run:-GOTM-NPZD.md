@@ -20,7 +20,7 @@ Make a working directory and create a symbolic link to `fabm0d` in it. Copy inpu
 
 [~/fabm-demo/gotm-npzd]$ ln -s ../bin/fabm0d .
 
-[~/../fabm-demo/gotm-npzd]$ ls -Ggh
+[~/fabm-demo/gotm-npzd]$ ls -Ggh
 
 -rwxr-xr-x 1 394K Dec  1 20:21 env_nns_annual.dat
 lrwxrwxrwx 1   13 Dec  1 20:27 fabm0d -> ../bin/fabm0d
