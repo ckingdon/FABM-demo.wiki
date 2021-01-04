@@ -1,3 +1,12 @@
+Zotero citation format is "Elsevier - Harvard (with titles)". PDFs for many of the papers listed here can be found in the repo's [referencePDFs directory](https://github.com/NOAA-GLERL/FABM-demo/tree/main/referencePDFs).
+#
+
+Artioli, Y., Blackford, J.C., Butenschön, M., Holt, J.T., Wakelin, S.L., Thomas, H., Borges, A.V., Allen, J.I., 2012. The carbonate system in the North Sea: Sensitivity and model validation. Journal of Marine Systems 102–104, 1–13. https://doi.org/10.1016/j.jmarsys.2012.04.006
+
+Blackford, J.C., Burkill, P.H., 2002. Planktonic community structure and carbon cycling in the Arabian Sea as a result of monsoonal forcing: the application of a generic model. Journal of Marine Systems 36, 239–267. https://doi.org/10.1016/S0924-7963(02)00182-3
+
+Blackford, J.C., Gilbert, F.J., 2007. pH variability and CO2 induced acidification in the North Sea. Journal of Marine Systems, Contributions from Advances in Marine Ecosystem Modelling Research, 27-29 June, 2005, Plymouth, UK 64, 229–241. https://doi.org/10.1016/j.jmarsys.2006.03.016
+
 Bruggeman, J., Bolding, K., 2014. A general framework for aquatic biogeochemical models. Environmental Modelling & Software 61, 249–265. https://doi.org/10.1016/j.envsoft.2014.04.002
 
 Butenschön, M., Clark, J., Aldridge, J.N., Allen, J.I., Artioli, Y., Blackford, J., Bruggeman, J., Cazenave, P., Ciavatta, S., Kay, S., Lessin, G., van Leeuwen, S., van der Molen, J., Mora, L. de, Polimene, L., Sailley, S., Stephens, N., Torres, R., 2016. ERSEM 15.06: a generic model for marine biogeochemistry and the ecosystem dynamics of the lower trophic levels. Geoscientific Model Development 9, 1293–1339. https://doi.org/10.5194/gmd-9-1293-2016
@@ -12,6 +21,4 @@ Fennel, W., Neumann, T., 1996. The mesoscale variability of nutrients and plankt
 
 
 
-Zotero citation format:
-Elsevier - Harvard (with titles)
 

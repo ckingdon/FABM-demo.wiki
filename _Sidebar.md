@@ -8,16 +8,15 @@
     - [[Model Inputs and Test Run: GOTM NPZD]]
     - [[Outputs: GOTM NPZD]]
     - [[Key Functions: GOTM NPZD]]
-
-
 2. [[fabm0d: GOTM with NPZD and Carbonate]]
-    - [[Compiling the fabm0d Binary: GOTM NPZD CO3]]
-    - [[Model Inputs and Test Run: GOTM NPZD CO3]]
-    - [[Key Functions: GOTM NPZD CO3]]
+    - [[Model Inputs: GOTM NPZD CO3]]
+    - [[Key Functions and Coupling: GOTM NPZD CO3]]
     - [[Outputs: GOTM NPZD CO3]]
-3. 
-4. [[FVCOM with ERSEM]]
-7. [[test|title test + test]]
+3. [[fabm0d: ERSEM with NPZD]]
+4. [[1D: GOTM with ERSEM in a water column]]
+    - [[GOTM configuration: cross-walk to gotm.yaml from input.yaml, output.yaml, run.nml]]
+5. [[FVCOM with ERSEM]]
+6. [[test|title test + test]]
 
 **Operating Environment**
 - [[Shell and Operating System]]

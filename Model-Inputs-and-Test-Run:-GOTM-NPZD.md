@@ -1,9 +1,13 @@
 up next: [[Outputs: GOTM NPZD]]
 
 ## fabm/src/drivers/0d/fabm0d.F90
-[`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) ingests the the input files (below), intitializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
+[`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) reads the the input files (below), initializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
 
-This file explains `fabm0d` command usage, inputs, format of the environmental forcing data file, etc. Though it is fortran code, it is fairly obvious where and how inputs are ingested.
+This page explains `fabm0d` command usage, inputs, format of the environmental forcing data file, etc. Though it is fortran code, it is fairly obvious where and how inputs are ingested.
+
+required files: `<fabm-model-config>.yaml`, `run.nml`, `output.yaml`, `env_nns_annual.dat`
+
+_**Note:**_ The `fabm0d` binary uses the configuration files listed below (run.nml, fabm-gotm-npzd.yaml, input.yaml [not here yet], output.yaml). [Setting up a simulation with FABM support](https://github.com/fabm-model/fabm/wiki/GOTM#setting-up-a-simulation-with-fabm-support) implies that you need to create and use a `gotm.yaml` file. I believe this is only the case if running a biogeochemical model via the `gotm` binary (i.e. for 1D models; not the `fabm0d` binary). It appears that the `famb0d.F90` approach for handling configuration is based on a past version of GOTM and `gotm.F90`.
 #
 
 #### prepare working directory and inputs
@@ -46,7 +50,7 @@ repair_state=.false.
 ! ------------------------------------------------------------------
 
 &environment
-env_file='env_nns_annual.dat'
+env_file='env_nns_annual.dat' ! ignored if using input.yaml
 swr_method=0
 albedo_correction=.true.
 latitude=54.0
@@ -60,8 +64,8 @@ apply_self_shading=.false.
 
 &output
 output_format=1
-output_format=2
-output_file='output.dat'
+output_format=2          ! can't find explanation of difference between 1 and 2
+output_file='output.dat' ! ignored if using output.yaml
 nsave=6
 add_environment=.true.
 add_conserved_quantities=.false.
@@ -69,6 +73,13 @@ add_diagnostic_variables=.true.
 /
 ```
 tkref: how much detail is needed here?
+* `&model_setup` and `&environment` namelists are read by `./fabm/src/drivers/0d/fabm0d.F90`
+* `&output` namelist is read by `/fabm/src/drivers/0d/output.F90`
+* `swr` is shortwave radiation
+* `dt` is time step for integration in seconds
+* `ode_method` is used by `gotm/src/util/ode_solvers.F90` to specify Ordinary Differential Equation methodt
+* though output.dat is not created, you must provide value for `output_file` or model will error out
+* changing `nsave` appears to have no affect on output NetCDF file (i.e. file size and number of records in NetCDF does not change)
 #
 
 #### fabm-gotm-npzd.yaml
@@ -166,7 +177,8 @@ output:
 
 `time_unit:`
 * can be second hour day month year or dt
-* dt is ???
+* in `run.nml`, `dt` is time step for integration in seconds
+* my guess is that if `time_unit: dt` here then the value for dt from run.nml is used for time_unit, but not sure???
 
 `time_step:`
 * integer value that represents the number of steps of time unit to skip/keep
