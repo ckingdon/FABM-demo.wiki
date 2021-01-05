@@ -10,7 +10,7 @@ In this scenario the PML Carbonate Chemistry model ([[Blackford & Burkill 2002, 
 ***Note***: the carbonate model demonstrated here is included with FABM as an example. An updated version of this model is included as a sub-module of [ERSEM](https://www.pml.ac.uk/Modelling_at_PML/Models/ERSEM) ([[Butenschon et al 2016|References]]).
 
 * [[Model Inputs: GOTM NPZD CO3]]  
-* [[Key Functions: GOTM NPZD CO3]]  
+* [[Key Functions and Coupling: GOTM NPZD CO3]]  
 * [[Outputs: GOTM NPZD CO3]]  
 #
 
