@@ -1,5 +1,5 @@
 
-**hydrodynamic model**: [GOTM page](https://gotm.net/portfolio/) | [GOTM code](https://github.com/gotm-model/code)  
+**hydrodynamic model**: [GOTM homepage](https://gotm.net/portfolio/) | [GOTM code](https://github.com/gotm-model/code)  
 **biogeochemical model**: [NPZD code](https://github.com/fabm-model/fabm/blob/master/src/models/gotm/npzd.F90)  
 
 In this scenario GOTM ([[Burchard et al. 1999|References]]) is the **host** model, and NPZD is a built-in generic NPZD biogeochemical model ([[Fennel & Neumann 1996, Burchard et al. 2005|References]]). The binary executable fabm0d will be created.
