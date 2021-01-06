@@ -5,7 +5,8 @@
 **Examples & Scenarios**
 1. [[fabm0d: GOTM with NPZD]]
     - [[Compiling the fabm0d Binary: GOTM NPZD]]
-    - [[Model Inputs and Test Run: GOTM NPZD]]
+    - [[Model Inputs: GOTM NPZD]]
+    - [[Test Run: GOTM NPZD]]
     - [[Key Functions: GOTM NPZD]]
     - [[Outputs: GOTM NPZD]]
 2. [[fabm0d: GOTM with NPZD and Carbonate]]
