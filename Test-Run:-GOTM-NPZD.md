@@ -1,3 +1,5 @@
+up next: [[Outputs: GOTM NPZD]]
+
 #### `fabm0d` test run
 ***Warning***: If you specify no arguments you may overwrite your output file NetCDF file. The default behaviour for `fabm0d` (and perhaps for other compiled hydrodynamic host binaries) is to read default file names and run the model. To see the help message be sure to use the `-h` argument. Default input file names are found in `fabm0d.F90` (see section at top)
 
@@ -127,4 +129,3 @@ lrwxrwxrwx 1   13 Dec  4 20:27 fabm0d -> ../bin/fabm0d
 -rwxr-xr-x 1  814 Dec  4 22:00 run.nml
 ```
 #
-up next: [[Outputs: GOTM NPZD]]
