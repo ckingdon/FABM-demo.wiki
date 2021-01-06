@@ -1,4 +1,4 @@
-up next : [[Model Inputs and Test Run: GOTM NPZD]]
+up next : [[Model Inputs: GOTM NPZD]]
 
 #### create directories, clone FABM and GOTM github repositories
 ```console
@@ -142,6 +142,3 @@ fabm0d options:
   -r, --run_nml     namelist file with simualtion settings - default run.nml  
   -y, --yaml file   yaml-formatted file FABM configuration - default fabm.yaml
 ```
-
-
-up next : [[Model Inputs and Test Run: GOTM NPZD]]
