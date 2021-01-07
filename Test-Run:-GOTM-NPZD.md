@@ -1,7 +1,6 @@
-up next: [[Key Functions: GOTM NPZD]]
+## ./fabm0d -h
 
-#### `fabm0d` test run
-***Warning***: If you specify no arguments you may overwrite your output file NetCDF file. The default behaviour for `fabm0d` (and perhaps for other compiled hydrodynamic host binaries) is to read default file names and run the model. To see the help message be sure to use the `-h` argument. Default input file names are found in `fabm0d.F90` (see section at top)
+***Warning***: If you specify no arguments you may **overwrite your output file NetCDF file**. The default behaviour for `fabm0d` (and perhaps for other compiled hydrodynamic host binaries) is to read default file names and run the model. To see the help message be sure to use the `-h` argument. Default input file names are found in `fabm0d.F90` (see section at top)
 
 ```CONSOLE
 [~/../fabm-demo/gotm-npzd]$ ./fabm0d -h
@@ -20,8 +19,10 @@ fabm0d options:
   -r, --run_nml     namelist file with simualtion settings - default run.nml
   -y, --yaml file   yaml-formatted file FABM configuration - default fabm.yaml
 ```
+#
 
-IMO, it is prudent to explicitly specify arguments rather than accepting default settings whenever possible. Note that `fabm0d` does not allow the user to specified name for `output.yaml` (i.e. it must be named 
+#### 
+IMO, it is prudent to explicitly specify arguments rather than accepting default settings whenever possible. However, `fabm0d` does not allow the user to specify `output.yaml`. There must be a file named `output.yaml` in your working directory. In the example below, the output netcdf file will be named `gotm-npzd.nc`. See [[this explanation|Model Inputs: GOTM NPZD#outputyaml]] for more details.
 
 ```CONSOLE
 [~/../fabm-demo/gotm-npzd]$ head output.yaml
