@@ -1,5 +1,3 @@
-up next : [[Model Inputs: GOTM NPZD]]
-
 #### create directories, clone FABM and GOTM github repositories
 ```console
 [~]$ mkdir fabm-demo
