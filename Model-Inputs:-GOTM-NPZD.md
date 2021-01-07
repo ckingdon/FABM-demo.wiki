@@ -1,5 +1,3 @@
-up next: [[Test Run: GOTM NPZD]]
-
 ## fabm/src/drivers/0d/fabm0d.F90
 [`fabm0d.F90`](https://github.com/fabm-model/fabm/blob/master/src/drivers/0d/fabm0d.F90) reads the the input files (below), initializes the model (as a whole), then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
 
@@ -83,7 +81,7 @@ tkref: how much detail is needed here?
 #
 
 #### fabm-gotm-npzd.yaml
-[fabm-gotm-npzd.yaml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/fabm-gotm-npzd.yaml) is a YAML-formatted text file that contains the configuration for biogeochemical models to be used. Each biogeochemical model falls immediately beneath the `instances` level and is given an arbitrary name (e.g. `npzd:`). Biogeochemical models are linked to a single host hydrodynamic model, and this very simple example demonstrates how one could parameterize and initialize a `gotm/npzd` model instance.
+[fabm-gotm-npzd.yaml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/fabm-gotm-npzd.yaml) is a YAML-formatted text file that contains the configuration for biogeochemical models to be used. Each biogeochemical model falls immediately beneath the `instances:` level and is given an arbitrary name (e.g. `npzd:`). Biogeochemical models are linked to a single host hydrodynamic model, and this very simple example demonstrates how one could parameterize and initialize a `gotm/npzd` model instance.
 ```YAML
 instances:
   npzd:
@@ -111,7 +109,9 @@ instances:
       zoo: 1e-15       # zooplankton (mmol m-3)
       det: 4.5         # detritus (mmol m-3)
 ```
-Key YAML configuration sections presented in this example are `model`, `parameters`, and `initialization`. Other possible keywords include `long_name`, `coupling`, `use`, and `check_conservation`.
+Key YAML configuration sections presented in this example are `model`, `parameters:`, and `initialization:`. Other possible keywords include `long_name:`, `coupling:`, `use:`, and `check_conservation:`.
+
+The [[Key Functions|Key Functions: GOTM NPZD#fabm-gotm-npzdyaml]] section explains the `parameters:` and `initialization:` settings provided for this scenario.
 
 The FABM developers provide [further explanation](https://github.com/fabm-model/fabm/wiki/Setting-up-a-simulation) of how and why YAML files are used. More complex YAML model configurations will be explored in subsequent model scenarios.
 #
