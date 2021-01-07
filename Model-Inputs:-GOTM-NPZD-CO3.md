@@ -1,7 +1,5 @@
-up next: [[Key Functions and Coupling: GOTM NPZD CO3]]
-
 ## fabm/src/drivers/0d/fabm0d.F90
-This page refers to the [[Model Inputs and Test Run: GOTM NPZD]] for descriptions of several the procedures and required input files.
+This page refers to the [[Model Inputs: GOTM NPZD]] and [[Test Run: GOTM NPZD]] for descriptions of several the procedures and required input files.
 
 As in the case with the GOTM-NPZD example, `fabm0d.F90` reads the the input files, initializes the model, then begins the process of coordinating interaction between hydrodynamic and biogeochemical models.
 
@@ -30,11 +28,11 @@ lrwxrwxrwx 1   13 Dec  1 20:27 fabm0d -> ../bin/fabm0d
 ```
 #
 #### run.nml
-This namelist file is the same as [[run.nml|Model Inputs and Test Run: GOTM NPZD#runnml]] from a previous example.
+This namelist file is the same as [[run.nml|Model Inputs: GOTM NPZD#runnml]] from the previous example.
 #
 
 #### fabm-gotm-npzd-carbonate.yaml
-See the description for [[fabm-gotm-npzd.yaml|Model Inputs and Test Run: GOTM NPZD#fabm-gotm-npzdyaml]] from the earlier example.
+See the description for [[fabm-gotm-npzd.yaml|Model Inputs: GOTM NPZD#fabm-gotm-npzdyaml]] from the previous example.
 
 Adding the `pml/carbonate` model looks like this:
 
@@ -78,7 +76,7 @@ instances:
 ```
 
 #### input.yaml
-tkref: need better description: used to prescribe variable inputs for biogeochemical models (depth-dependent or -independent)
+This file is used to prescribe model-dependent input variables for the specified biogeochemical models. These inputs can be depth-dependent (>0D) or -independent (0D).
 
 ```YAML
 wind_speed:                
@@ -91,7 +89,7 @@ wind_speed:
 #
 
 #### wind.dat
-This file contains hourly observations of the local wind speed.
+Structured in the same manner as [[env_nns_annual.dat|Model Inputs: GOTM NPZD#env_nns_annualdat]], this file contains hourly observations of the local wind speed. If other models are coupled it should be possible to add columns to create a file that holds multiple input variables. `input.yaml` would be adjusted to reflect the addition of variables.
 
 ```CONSOLE
 [~/../gotm-npzd-co3/in_dat]$ head wind.dat && echo .. && tail wind.dat
@@ -119,11 +117,11 @@ This file contains hourly observations of the local wind speed.
 ```
 
 #### output.yaml
-This yaml file is the same as [[output.yaml|Model Inputs and Test Run: GOTM NPZD#outputyaml]] from a previous example.
+This yaml file is the same as [[output.yaml|Model Inputs: GOTM NPZD#outputyaml]] from a previous example.
 #
 
 #### env_nns_annual.dat
-This dat file is the same as [[env_nns_annual.dat|Model Inputs and Test Run: GOTM NPZD#env_nns_annualdat]] from a previous example.
+This dat file is the same as [[env_nns_annual.dat|Model Inputs: GOTM NPZD#env_nns_annualdat]] from a previous example.
 #
 
 https://github.com/fabm-model/fabm/wiki/GOTM#setting-up-a-simulation-with-fabm-support
