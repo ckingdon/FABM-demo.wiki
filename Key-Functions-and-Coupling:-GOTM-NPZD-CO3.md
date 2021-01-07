@@ -1,5 +1,5 @@
 ## fabm/src/models/pml/carbonate/carbonate.F90
-The form of the carbonate model demostrated here is included with FABM as legacy example only. Comments from `carbonate.F90` explain ...
+The form of the carbonate model demostrated here is included with FABM as a legacy example only. Comments from `carbonate.F90` explain this:
 ```CONSOLE
  ! !MODULE: fabm_pml_carbonate --- shell around carbonate chemistry model by
  ! Jerry Blackford (Plymouth Marine Laboratory), adapted for FABM by Jorn Bruggeman
@@ -9,7 +9,7 @@ The form of the carbonate model demostrated here is included with FABM as legacy
  ! ERSEM (http://ersem.com).
 ```
 
-As was the case with `npzd.F90`, there are key subroutines ...
+As was the case with [[npzd.F90|Key Functions: GOTM NPZD#npzdF90]], `carbonate.F90` has key subroutines and utilizes [[header files and fortran preprocessor macros|Key Functions: GOTM NPZD#header files and fortran preprocessor macros]]
 
 ```FORTRAN
 subroutine initialize(self, configunit)
