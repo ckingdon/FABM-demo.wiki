@@ -50,7 +50,7 @@ More details below ...
 #
 
 #### fabm-gotm-npzd.yaml
-The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model Inputs: GOTM NPZD#fabm-gotm-npzdyaml]] are described in [Burchard et al, 2005](References). Table 3 describes the `initialization:` block where the initial concentrations of the four state variables are set.
+The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model Inputs: GOTM NPZD#fabm-gotm-npzdyaml]] are explained in [Burchard et al, 2005](References). Table 3 describes the `initialization:` block where the initial concentrations of the four state variables are set.
 |Table 3 |
 |:------:|
 |<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/graphics/Burchard-et-al-2005-Tab03.png" width="500">|
@@ -63,7 +63,7 @@ Table 4 | Equations 28 - 35
 #
 
 #### fabm/src/models/gotm/npzd.F90
-Each of the seven processes represented by equations 28-35 (above) are found in `npzd.F90`. Preprocessor variables are used extensively. Interpreting the source code is made easier by expanding the preprocessor macros.
+The seven processes that are represented by equations 28-35 (above) comprise the model and are found in `npzd.F90`. Preprocessor variables are used extensively. Interpreting the source code is made easier by expanding the preprocessor macros.
 #
 
 #### header files and fortran preprocessor macros
