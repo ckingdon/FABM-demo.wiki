@@ -50,7 +50,7 @@ More details below ...
 #
 
 #### fabm-gotm-npzd.yaml
-The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model Inputs and Test Run: GOTM NPZD#fabm-gotm-npzdyaml]] are described in [Burchard et al, 2005](References). Table 3 describes the `initialization:` block where the initial concentrations of the four state variables are set. Table 4 describes the `parameters:` block that sets empirical constants for the model.
+The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model Inputs: GOTM NPZD#fabm-gotm-npzdyaml]] are described in [Burchard et al, 2005](References). Table 3 describes the `initialization:` block where the initial concentrations of the four state variables are set. Table 4 describes the `parameters:` block that sets empirical constants for the model.
 #
 
 #### fabm/src/models/gotm/npzd.F90
