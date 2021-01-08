@@ -1,4 +1,4 @@
-### view gotm-npzd.nc metadata in command shell
+### view NetCDF file gotm-npzd.nc metadata in command shell
 Use `ncdump` to view the NetCDF header and view variable names, units, etc.
 
 To view all information about the header for NetCDF file named gotm-npzd.nc:
