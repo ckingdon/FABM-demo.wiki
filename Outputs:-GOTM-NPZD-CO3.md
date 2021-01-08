@@ -13,7 +13,7 @@ To view only the variable names and units:
 #
 
 ### use R / RStudio to view NetCDF variables
-plot_netcdf_15.R
+plot_gotm-npzd-co3.R
 The `ncdf4` library is used in this R script to read and plot variables from gotm-npzd.nc.
 
 ```Rscript
@@ -22,9 +22,6 @@ The `ncdf4` library is used in this R script to read and plot variables from got
 #
 
 ### PNG plots tkref: update
-These PNGs and others are [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots).  
+These PNGs and others are [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/02-gotm-npzd-co3/variable_plots).  
 
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_nut.png" width="400">
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_phy.png" width="400">
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_zoo.png" width="400">
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_det.png" width="400">
+<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/02-gotm-npzd-co3/variable_plots/gotm-npzd-carbonate-w_10-s_DAT-dic_2100.png" width="600">
