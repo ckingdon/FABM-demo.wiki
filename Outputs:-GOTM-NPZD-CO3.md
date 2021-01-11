@@ -7,6 +7,6 @@
 #
 
 ### PNG plot example
-Other example plot PNFs are [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/02-gotm-npzd-co3/variable_plots).  
+Other example plots are [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/02-gotm-npzd-co3/variable_plots).  
 
 <img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/02-gotm-npzd-co3/variable_plots/gotm-npzd-carbonate-w_10-s_DAT-dic_2100.png" width="600">
