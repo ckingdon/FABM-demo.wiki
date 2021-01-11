@@ -15,6 +15,7 @@
     - [[Outputs: GOTM NPZD CO3]]
 1. [[1D: GOTM with NPZD]]
 1. [[1D: GOTM with ERSEM in a water column]]
+    - [[Compiling the gotm1d binary: GOTM ERSEM]]
     - [[GOTM configuration: cross-walk to gotm.yaml from input.yaml, output.yaml, run.nml]]
 1. [[FVCOM with ERSEM]]
 1. [[test|title test + test]]
