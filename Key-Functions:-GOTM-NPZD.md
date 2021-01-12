@@ -1,10 +1,23 @@
-
-***tkref: add section on /drivers/fabm0d.F90 showing where env_nns_annual.data fields are identified and read***
-
-
 The NPZD biogeochemical model ([Burchard et al, 2005](References)) demonstrated here is included with FABM. A brief description can be found in the comments at the top of `npzd.F90`.
 
 The model employs four state variables (nutrients, phytoplankton, zooplankton, detritus) while considering nutrient availability (nutrient uptake by phytoplankton), light availability, grazing of zooplankton on phytoplankton, phytoplankton excretion, zooplankton excretion, remineralization of detritus to nutrients, phytoplankton mortality, and zooplankton mortality (eqs 28-35, respectively).
+#
+
+#### /drivers/fabm0d.F90 reads external dependencies (env_nns_annual.dat)
+
+```FORTRAN
+! Open the file with observations of the local environment.
+LEVEL1 'init environment'
+LEVEL2 'reading local environment data from:'
+LEVEL3 trim(env_file)
+call init_input()
+call light%configure(method=2, path=env_file, index=1, name='shortwave radiation')
+call temp%configure(method=2, path=env_file, index=2, name='temperature')
+call salt%configure(method=2, path=env_file, index=3, name='salinity')
+call register_input(light)
+call register_input(temp)
+call register_input(salt)
+```
 #
 
 #### general notes on FABM biogeochemical models
