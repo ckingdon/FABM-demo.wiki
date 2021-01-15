@@ -1,0 +1,1 @@
+This is from the GOTM-provided [NNS Annual](https://github.com/gotm-model/cases/tree/master/nns_annual) test case. The goal was to run a non-biogeochemical-linked GOTM scenario that is more complex than the simplest [[1D: GOTM Couette flow]] case. After this, the [[1D: GOTM with NPZD]] scenario adds the FABM NPZD biogeochemical model example.
