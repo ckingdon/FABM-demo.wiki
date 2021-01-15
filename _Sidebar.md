@@ -16,7 +16,6 @@
 1. [[1D: GOTM Couette flow]]
     - [[Compiling the gotm1d Binary]]
     - [[Another Wiki Page]]
-    - [[Another Wiki Page]]
 1. [[1D: GOTM NNS Annual]]
     - [[Compiling the gotm1d Binary]]
     - [[Another Wiki Page]]
