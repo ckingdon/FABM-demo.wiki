@@ -9,3 +9,5 @@ In this scenario GOTM ([[Burchard et al. 1999|References]]) is the **host** mode
 * [[Test Run: GOTM NPZD]]  
 * [[Key Functions: GOTM NPZD]]  
 * [[Outputs: GOTM NPZD]]  
+
+Files for this demonstration can be found in the [0d-gotm-npzd](https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd) directory, which is part of the the associated [FABM-demo](https://github.com/NOAA-GLERL/FABM-demo) repository.
