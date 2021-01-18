@@ -7,6 +7,6 @@ This is an extension of the [[fabm0d: GOTM with NPZD]] demonstration. In this sc
 * [[Key Functions and Coupling: GOTM NPZD CO3]]  
 * [[Outputs: GOTM NPZD CO3]]  
 
-Files for this demonstration can be found in the [0d-gotm-npzd](https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd) directory, which is part of the the associated [FABM-demo](https://github.com/NOAA-GLERL/FABM-demo) repository.                                                                               
+Files for this demonstration can be found in the [0d-gotm-npzd-co3](https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd-co3) directory, which is part of the the associated [FABM-demo](https://github.com/NOAA-GLERL/FABM-demo) repository.                                                                               
 
 ***Note***: The carbonate model demonstrated here is included with FABM as a legacy example. An updated version of this model is included as a sub-module of [ERSEM](https://www.pml.ac.uk/Modelling_at_PML/Models/ERSEM) ([[Butenschon et al 2016|References]]).
