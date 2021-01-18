@@ -3,10 +3,10 @@
 #
 
 ### use R / RStudio to plot NetCDF variables
-[plot_gotm-npzd-co3.R](https://github.com/NOAA-GLERL/FABM-demo/blob/main/02-gotm-npzd-co3/plot_gotm-npzd-co3.R) uses the `ncdf4` library to access variables from NetCDF files.
+[plot_gotm-npzd-co3.R](https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd-co3/plot_gotm-npzd-co3.R) uses the `ncdf4` library to access variables from NetCDF files.
 #
 
 ### PNG plot example
-Other example plots are [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/02-gotm-npzd-co3/variable_plots).  
+Other example plots are [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd-co3/variable_plots).  
 
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/02-gotm-npzd-co3/variable_plots/gotm-npzd-carbonate-w_10-s_DAT-dic_2100.png" width="600">
+<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd-co3/variable_plots/gotm-npzd-carbonate-w_10-s_DAT-dic_2100.png" width="600">

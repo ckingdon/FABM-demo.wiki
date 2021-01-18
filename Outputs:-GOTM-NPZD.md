@@ -118,9 +118,9 @@ par(ask=FALSE) # disable "Hit <Return> to see next plot"
 #
 
 ### PNG plots
-These PNGs and others are [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots).  
+These PNGs and others are [here](https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd/variable_plots).  
 
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_nut.png" width="400">
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_phy.png" width="400">
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_zoo.png" width="400">
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/01-gotm-npzd/variable_plots/npzd_det.png" width="400">
+<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd/variable_plots/npzd_nut.png" width="400">
+<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd/variable_plots/npzd_phy.png" width="400">
+<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd/variable_plots/npzd_zoo.png" width="400">
+<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd/variable_plots/npzd_det.png" width="400">
