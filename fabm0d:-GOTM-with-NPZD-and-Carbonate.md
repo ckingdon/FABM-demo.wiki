@@ -1,5 +1,6 @@
 **hydrodynamic model**: [GOTM homepage](https://gotm.net/portfolio/) | [GOTM code](https://github.com/gotm-model/code)  
 **biogeochemical models**: [NPZD code](https://github.com/fabm-model/fabm/blob/master/src/models/gotm/npzd.F90) | [Carbonate Chemistry code](https://github.com/fabm-model/fabm/blob/master/src/models/pml/carbonate/carbonate.F90)
+**FABM-demo repo files**: [0d-gotm-npzd-co3](https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd-co3)  
 
 This is an extension of the [[fabm0d: GOTM with NPZD]] demonstration. In this scenario the PML Carbonate Chemistry model ([[Blackford & Burkill 2002, Blackford & Gilbert 2007, Artioli et al 2012|References]]) is coupled with the NPZD model ([[Fennel & Neumann 1996, Burchard et al. 2005\|References]]). There is no need to re-build the `fabm0d` binary executable as it will be reused from the GOTM-NPZD demonstration.
 
