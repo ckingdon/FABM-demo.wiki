@@ -93,7 +93,7 @@ This will create a preprocessor macro-expanded version of `npzd.F90` named `npzd
 #
 
 #### fabm/include/fabm.h
-Here are some macros that are used in `npzd.F90` as they are defined by `fabm.h`:
+Here are some macros that are used in `npzd.F90` as they are defined by [`fabm.h`](https://github.com/fabm-model/fabm/blob/master/include/fabm.h):
 
 ```C
 #define _ARGUMENTS_INTERIOR_ cache
