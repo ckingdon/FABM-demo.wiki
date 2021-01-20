@@ -1,0 +1,12 @@
+[35m[K./Compiling-the-gotm1d-Binary.md[m[K[36m[K:[m[K[~/fabm-demo/build/[01;31m[Kgotm1d[m[K]$ cmake3 ../../git/gotm \
+[35m[K./Compiling-the-gotm1d-Binary.md[m[K[36m[K:[m[K       2>&1 | tee ../log.[01;31m[Kgotm1d[m[K.cmake3
+[35m[K./Compiling-the-gotm1d-Binary.md[m[K[36m[K:[m[K[~/fabm-demo/build/[01;31m[Kgotm1d[m[K]$ make install 2>&1 | tee ../log.make-install
+[35m[K./Compiling-the-gotm1d-Binary.md[m[K[36m[K:[m[KThis creates a binary executable in `../../bin/gotm`. For this wiki, the `gotm` binary has been renamed to `[01;31m[Kgotm1d[m[K`, then linked into the respective working directory for each scenario.
+[35m[K./Compiling-the-gotm1d-Binary.md[m[K[36m[K:[m[K[~/fabm-demo/yourworkingdir]$ ln -s ../bin/[01;31m[Kgotm1d[m[K .
+[35m[K./Compiling-the-gotm1d-Binary.md[m[K[36m[K:[m[K- in my local working directory I renamed the `gotm` binary to `[01;31m[Kgotm1d[m[K` after it was compiled .. this was to keep binaries separate .. though I don't think this is necessary
+[35m[K./Compiling-the-gotm1d-Binary:-GOTM-ERSEM.md[m[K[36m[K:[m[K[~/fabm-demo/build/[01;31m[Kgotm1d[m[K]$ cmake \
+[35m[K./Compiling-the-gotm1d-Binary:-GOTM-ERSEM.md[m[K[36m[K:[m[K    2>&1 | tee ../log.[01;31m[Kgotm1d[m[K.cmake3
+[35m[K./_Sidebar.md[m[K[36m[K:[m[K    - [[Compiling the [01;31m[Kgotm1d[m[K Binary]]
+[35m[K./_Sidebar.md[m[K[36m[K:[m[K    - [[Compiling the [01;31m[Kgotm1d[m[K Binary]]
+[35m[K./_Sidebar.md[m[K[36m[K:[m[K    - [[Compiling the [01;31m[Kgotm1d[m[K Binary]]
+[35m[K./_Sidebar.md[m[K[36m[K:[m[K    - [[Compiling the [01;31m[Kgotm1d[m[K Binary: GOTM ERSEM]]
