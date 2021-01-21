@@ -1,14 +1,41 @@
 This page shows the entire process of running this scenario: model setup, run, and reviewing the resulting NetCDF file.
 
-Only the `gotm` binary executable and this [[`gotm.yaml`]](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/gotm.yaml) file are required. No input data files are required. All necessary parameters (e.g. start/stop times, location, time step, depth and layers, etc) are specified in `gotm.yaml`.
+Only the `gotm` binary executable and this  file are required. No input data files are required. All necessary parameters (e.g. start/stop times, location, time step, depth and layers, etc) are specified in `gotm.yaml`.
 
-## `gotm.yaml`
+#### `gotm.yaml`
+Review [[`gotm.yaml`]](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/gotm.yaml) for all details. Here are some important excerpts:
 
+````YAML
+location:
+   name: equator                   # station name used in output [default=GOTM site]
+   latitude: 0.0                   # latitude [degrees North; min=-90.0; max=90.0; default=0.0]
+   longitude: 0.0                  # longitude [degrees East; min=-360.0; max=360.0; default=0.0]
+   depth: 10.0                     # water depth [m; min=0.0; default=100.0]
+time:
+   start: 2005-01-01 00:00:00      # start date and time [yyyy-mm-dd HH:MM:SS; default=2017-01-01 00:00:00]
+   stop: 2005-01-02 00:00:00       # stop date and time [yyyy-mm-dd HH:MM:SS; default=2018-01-01 00:00:00]
+   dt: 10.0                        # time step for integration [s; min=0.0; default=3600.0]
+grid:
+   nlev: 100                       # number of layers [min=1; default=100]
+```
+The model runs for 24 hours, for a depth of 10 m divided into 100 layers.
 
+````YAML
+output:
+   couette-flow:                        # path of output file, excluding extension
+      format: netcdf               # format [text, netcdf; default=netcdf]
+      time_unit: dt                # time unit [second, hour, day, month, year, dt=model time step; default=day]
+      time_step: 360               # number of time units between output [min=1; default=1]
+      time_method: point           # treatment of time dimension [point=instantaneous, mean, integrated; default=point]
+      variables:
+      - source: *                  # variable name in model
+````
+The time between output is 360 s (1 h), so the NetCDF will record 25 (0 h to 24 h) time steps.
+#
 
-## run the model
+#### run the model
 ```console
-[~/fabm-demo/1d-gotm-couette]$ ./gotm gotm.yaml 2>&1 | tee log.couette
+[~/fabm-demo/1d-gotm-couette]$ ./gotm gotm.yaml 2>&1 | tee log.couette-flow
 
  ------------------------------------------------------------------------
  GOTM started on 2021/01/13 at 20:29:22                                  
@@ -52,14 +79,31 @@ Compiler: Intel 17.0.6.20171215
 
 ````
 
-## couette-flow.nc header
+#### couette-flow.nc header
+```CONSOLE
+[~/fabm-demo/1d-gotm-couette]$ ncdump -h couette-flow.nc | head
 
-## explore data with R
+netcdf couette-flow {
+dimensions:
+        time = UNLIMITED ; // (25 currently)
+        lon = 1 ;
+        lat = 1 ;
+        z = 100 ;
+        zi = 101 ;
+variables:
+        double time(time) ;
+                time:long_name = "time" ;
+```
 
-## example output
+#### explore data with R
+[[plot_couette.R]](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/plot_couette.R) shows how to parse and plot data. Plots from this script mimic those provided in the GOTM Idealized Case. 
 
+#### example output
+u: x-velocity profile
 <img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-u.png" width="600">
+num: turbulent diffusivity of momentum profile
 <img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-num.png" width="600">
+taux: turbulent flux of momentum (x) profile
 <img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-taux.png" width="600">
 
 
