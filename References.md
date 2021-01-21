@@ -11,6 +11,8 @@ Blackford, J.C., Gilbert, F.J., 2007. pH variability and CO2 induced acidificati
 
 Bruggeman, J., Bolding, K., 2014. A general framework for aquatic biogeochemical models. Environmental Modelling & Software 61, 249–265. https://doi.org/10.1016/j.envsoft.2014.04.002 [-download pdf-](files/pdf/Bruggeman_and_Bolding_-_2014_-_A_general_framework_for_aquatic_biogeochemical_mod.pdf)
 
+[[-download pdf-|files/pdf/Bruggeman_and_Bolding_-_2014_-_A_general_framework_for_aquatic_biogeochemical_mod.pdf]]
+
 Butenschön, M., Clark, J., Aldridge, J.N., Allen, J.I., Artioli, Y., Blackford, J., Bruggeman, J., Cazenave, P., Ciavatta, S., Kay, S., Lessin, G., van Leeuwen, S., van der Molen, J., Mora, L. de, Polimene, L., Sailley, S., Stephens, N., Torres, R., 2016. ERSEM 15.06: a generic model for marine biogeochemistry and the ecosystem dynamics of the lower trophic levels. Geoscientific Model Development 9, 1293–1339. https://doi.org/10.5194/gmd-9-1293-2016
 
 Burchard, H., Deleersnijder, E., Meister, A., 2005. Application of modified Patankar schemes to stiff biogeochemical models for the water column. Ocean Dynamics 55, 326–337. https://doi.org/10.1007/s10236-005-0001-x
