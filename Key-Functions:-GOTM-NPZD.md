@@ -69,7 +69,7 @@ The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model In
 |<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/99-graphics/Burchard-et-al-2005-Tab03.png" width="500">|
 |[[/images/Burchard-et-al-2005-Tab03.png]]|
 |![Table 3](/images/Burchard-et-al-2005-Tab03.png)|
-|<img src="/images/Burchard et al 2005 Tab03.png" width="500">|
+|<img src="/images/Burchard-et-al-2005-Tab03.png" width="500">|
 
 Table 4 describes the `parameters:` block that sets empirical constants for the model.
 
