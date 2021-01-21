@@ -66,8 +66,6 @@ More details below ...
 The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model Inputs: GOTM NPZD#fabm-gotm-npzdyaml]] are explained in [Burchard et al, 2005](References). Table 3 describes the `initialization:` block where the initial concentrations of the four state variables are set.
 |Table 3 |
 |:------:|
-|<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/99-graphics/Burchard-et-al-2005-Tab03.png" width="500">|
-|<img src="https://github.com/NOAA-GLERL/FABM-demo/wiki/images/Burchard-et-al-2005-Tab03.png" width="500">|
 |<img src="images/Burchard-et-al-2005-Tab03.png" width="500">|
 
 Table 4 describes the `parameters:` block that sets empirical constants for the model.
@@ -75,6 +73,7 @@ Table 4 describes the `parameters:` block that sets empirical constants for the 
 Table 4 | Equations 28 - 35
 :------:|:---------:
 <img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/99-graphics/Burchard-et-al-2005-Tab04.png" width="400">|<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/99-graphics/Burchard-et-al-2005-eq28-35.png" width="400">
+|<img src="images/Burchard-et-al-2005-Tab04.png" width="500">|<img src="images/Burchard-et-al-2005-eq28-35.png" width="500">|
 #
 
 #### fabm/src/models/gotm/npzd.F90
