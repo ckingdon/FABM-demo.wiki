@@ -16,7 +16,7 @@ Only the `gotm` binary executable and `gotm.yaml` file are required. No input da
 #### `gotm.yaml`
 Review [`gotm.yaml`](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/gotm.yaml) for all details. Here are some important excerpts:
 
-````YAML
+```YAML
 ...
 location:
    name: equator                   # station name used in output [default=GOTM site]
@@ -89,7 +89,7 @@ FABM:    v1.0.2-27-g3a0a3e8-dirty (master branch)
 NetCDF:  4.5.0 of Apr 25 2018 15:35:52 $                                
 ------------------------------------------------------------------------
 Compiler: Intel 17.0.6.20171215                                         
-````
+```
 
 #### couette-flow.nc header
 ```CONSOLE
