@@ -72,7 +72,6 @@ Table 4 describes the `parameters:` block that sets empirical constants for the 
 
 Table 4 | Equations 28 - 35
 :------:|:---------:
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/99-graphics/Burchard-et-al-2005-Tab04.png" width="400">|<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/99-graphics/Burchard-et-al-2005-eq28-35.png" width="400">
 |<img src="images/Burchard-et-al-2005-Tab04.png" width="500">|<img src="images/Burchard-et-al-2005-eq28-35.png" width="500">|
 #
 
