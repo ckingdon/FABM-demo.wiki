@@ -1,6 +1,6 @@
 Zotero citation format is "Elsevier - Harvard (with titles)". PDFs for many of the papers listed here can be found in the repo's [referencePDFs directory](https://github.com/NOAA-GLERL/FABM-demo/tree/main/99-referencePDFs)
 
-[reference PDF directory](/files/pdf)
+[reference PDF directory](files/pdf)
 #
 
 Artioli, Y., Blackford, J.C., Butenschön, M., Holt, J.T., Wakelin, S.L., Thomas, H., Borges, A.V., Allen, J.I., 2012. The carbonate system in the North Sea: Sensitivity and model validation. Journal of Marine Systems 102–104, 1–13. https://doi.org/10.1016/j.jmarsys.2012.04.006
