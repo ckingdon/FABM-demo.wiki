@@ -63,7 +63,7 @@ More details below ...
 #
 
 #### fabm-gotm-npzd.yaml
-The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model Inputs: GOTM NPZD#fabm-gotm-npzdyaml]] are explained in [Burchard et al, 2005](References). Table 3 describes the `initialization:` block where the initial concentrations of the four state variables are set.
+The `parameters:` and `initialization:` blocks of [[fabm-gotm-npzd.yaml|Model Inputs: 0D GOTM NPZD#fabm-gotm-npzdyaml]] are explained in [Burchard et al, 2005](References). Table 3 describes the `initialization:` block where the initial concentrations of the four state variables are set.
 |Table 3 |
 |:------:|
 |<img src="images/Burchard-et-al-2005-Tab03.png" width="500">|

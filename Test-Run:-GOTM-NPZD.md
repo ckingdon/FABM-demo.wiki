@@ -22,7 +22,7 @@ fabm0d options:
 #
 
 #### 
-IMO, it is prudent to explicitly specify arguments rather than accepting default settings whenever possible. However, `fabm0d` does not allow the user to specify `output.yaml`. There must be a file named `output.yaml` in your working directory. In the example below, the output netcdf file will be named `gotm-npzd.nc`. See [[this explanation|Model Inputs: GOTM NPZD#outputyaml]] for more details.
+IMO, it is prudent to explicitly specify arguments rather than accepting default settings whenever possible. However, `fabm0d` does not allow the user to specify `output.yaml`. There must be a file named `output.yaml` in your working directory. In the example below, the output netcdf file will be named `gotm-npzd.nc`. See [[this explanation|Model Inputs: 0D GOTM NPZD#outputyaml]] for more details.
 
 ```CONSOLE
 [~/../fabm-demo/gotm-npzd]$ head output.yaml

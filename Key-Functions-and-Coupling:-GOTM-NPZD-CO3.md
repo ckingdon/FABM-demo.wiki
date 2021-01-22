@@ -9,7 +9,7 @@ The form of the carbonate model demostrated here is included with FABM as a lega
  ! ERSEM (http://ersem.com).
 ```
 
-As was the case with [[npzd.F90|Key Functions: GOTM NPZD#npzdF90]], `carbonate.F90` has key subroutines and utilizes [[header files and fortran preprocessor macros|Key Functions: GOTM NPZD#header files and fortran preprocessor macros]]
+As was the case with [[npzd.F90|Key Functions: 0D GOTM NPZD#npzdF90]], `carbonate.F90` has key subroutines and utilizes [[header files and fortran preprocessor macros|Key Functions: 0D GOTM NPZD#header files and fortran preprocessor macros]]
 
 ```FORTRAN
 subroutine initialize(self, configunit)

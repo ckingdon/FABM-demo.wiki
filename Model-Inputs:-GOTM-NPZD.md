@@ -111,7 +111,7 @@ instances:
 ```
 Key YAML configuration sections presented in this example are `model`, `parameters:`, and `initialization:`. Other possible keywords include `long_name:`, `coupling:`, `use:`, and `check_conservation:`.
 
-The [[Key Functions|Key Functions: GOTM NPZD#fabm-gotm-npzdyaml]] section explains the `parameters:` and `initialization:` settings provided for this scenario.
+The [[Key Functions|Key Functions: 0D GOTM NPZD#fabm-gotm-npzdyaml]] section explains the `parameters:` and `initialization:` settings provided for this scenario.
 
 The FABM developers provide [further explanation](https://github.com/fabm-model/fabm/wiki/Setting-up-a-simulation) of how and why YAML files are used. More complex YAML model configurations will be explored in subsequent model scenarios.
 #
