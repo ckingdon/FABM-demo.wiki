@@ -23,4 +23,28 @@ lrwxrwxrwx 1   15 Jan 21 18:35 gotm -> ../bin/bin/gotm
 -rw-r--r-- 1 4.2K Jan 18 22:06 plot_nnsa.R                        
 -rwxr-xr-x 1 1.4K Jan 13 19:37 README_from_gotm                   
 ```
- 
+
+#### gotm.yaml
+link to repo file
+explain generalities with snippets
+
+#### input `.dat` files
+link to repo folder/files
+explain each file with `gotm.yaml` snippets
+
+#### fabm.yaml
+must be named `fabm.yaml`
+`gotm` binary can not point to this file .. it just looks for any file named `fabm.yaml`
+#
+
+### Data Files
+Each of the files listed below are referenced in `gotm.yaml`. contain respective Chronological depth profile data are provided in `t_prof` and `s_prof`. 
+
+#### t_prof_file.dat and s_prof_file.dat
+GOTM can use [depth-dependent variables](https://github.com/fabm-model/fabm/wiki/GOTM#depth-dependent-variables) to set initial conditions (i.e. a single profile for the start time) or relax the model to prescribed or observed values over the time of the model run (i.e. profiles for many times).
+
+#### meteo_file.dat, sst_file.dat, ext_press_file.dat, zeta_file.dat
+These are [depth-independent variables](https://github.com/fabm-model/fabm/wiki/GOTM#depth-independent-variables) that drive the physical model. They need to be in chronological order and exceed the model's time window.
+zeta_file.dat, surface elevation, is not used by the model but is included in the repository
+
+

@@ -3,7 +3,7 @@
 [[Preamble]]
 
 **Examples & Scenarios**
-1. [[fabm0d: GOTM with NPZD]]
+1. [[0D: GOTM with NPZD]]
     - [[Compiling the fabm0d Binary: GOTM NPZD]]
     - [[Model Inputs: GOTM NPZD]]
     - [[Test Run: GOTM NPZD]]
