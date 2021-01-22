@@ -19,6 +19,7 @@
 1. [[1D: GOTM NNS Annual]]
     - [[Compiling the gotm Binary]]
     - [[Model Inputs: 1D GOTM NNSA]]
+    - [[Outputs: 1D GOTM NNSA]]
 1. [[1D: GOTM Lake Ravn]]
     - [[Compiling the gotm Binary]]
     - [[Another Wiki Page]]
