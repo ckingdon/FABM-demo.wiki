@@ -7,7 +7,7 @@
 - [[Compiling the gotm Binary]]
 - [[Model Run: Couette]]
 
-The goals for this scenario are to better understand the [[GOTM yaml configuration file|GOTM configuration: cross walk to gotm.yaml from input.yaml, output.yaml, run.nml]], the learn the format of the associated NetCDF file, and achieve a "clean" 1-D model run.
+The goals for this scenario are to better understand the [[GOTM yaml configuration file|GOTM configuration: cross walk to gotm.yaml from input.yaml, output.yaml, run.nml]], learn the format of the associated NetCDF file, and achieve a "clean" 1-D model run.
 Relevant files can be found in [1d-gotm-couette](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-couette).
 #
 

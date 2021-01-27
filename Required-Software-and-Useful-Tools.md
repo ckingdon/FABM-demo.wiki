@@ -13,20 +13,20 @@ Copies required libraries and the binary executable(s) to appropriate locations.
 
 ### ifort
 Located here:
-```
+```CONSOLE
 [~]$ which ifort                                                
 /cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/bin/intel64/ifort
 ```
 #
 
 ### gfortran
-Another compiler. Provide details on IEEE_ARITHMETIC agrument.
+Another compiler. tkref: Provide details on IEEE_ARITHMETIC agrument.
 #
 
 ### ldd
 Check if dependencies are availabe for a given binary executable.
 
-```
+```CONSOLE
 [~/../build/fabm0d]$ ldd ../../bin/fabm0d
         linux-vdso.so.1 =>  (0x00002aaaaaaab000)                      
         libnetcdff.so.6 => not found                                  
@@ -42,7 +42,7 @@ Check if dependencies are availabe for a given binary executable.
 
 ### locate
 Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` and `libnetcdf.so.13` can not be found.
-```
+```CONSOLE
 [~/../build/fabm0d]$ locate libnetcdff.so.6 | grep -v home         
 /cm/shared/apps/netcdf-fortran/gcc/64/4.4.5/lib/libnetcdff.so.6    
 /cm/shared/apps/netcdf-fortran/gcc/64/4.4.5/lib/libnetcdff.so.6.2.1
@@ -57,7 +57,7 @@ Useful for finding files system wide. Above, shared libraries `libnetcdff.so.6` 
 #
 
 ### $LD_LIBRARY_PATH
-```
+```CONSOLE
 [~/../build/fabm0d]$ echo $LD_LIBRARY_PATH                                                                                   
 /cm/shared/apps/mvapich2/intel/64/2.2rc1/lib:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/compiler/lib/intel64:/cm/shared/apps/intel/compilers_and_libraries/2017.6.256/linux/mpi/intel64/lib                                           
                                                                                                                              
@@ -79,8 +79,9 @@ scripts for plotting output
 
 [ncdf4 library for R](https://cran.r-project.org/web/packages/ncdf4/index.html)
 
-sort this list out: keep ncdump, ncinfo, etc
-```
+tkref: sort this list out: keep ncdump, ncinfo, etc
+
+```CONSOLE
 [~/../build/fabm0d]$ nc                                                                                   
 nc                ncargf90          ncat              ncdump            ncgmstat          ncra            
 nc3tonc4          ncargfile         ncatted           ncea              ncinfo            ncrcat          
