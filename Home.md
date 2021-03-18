@@ -6,4 +6,3 @@ The instructions related to file and directory organization are only suggestions
 
 Finally, this guide is written for users of the GLERL HPC (rh***2) circa Dec 2020, but *may* be useful for compiling and running FABM and related models on other systems.
 
-Happy FABM-ing!!!

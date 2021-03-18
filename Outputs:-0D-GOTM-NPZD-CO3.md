@@ -1,5 +1,9 @@
 ### view NetCDF metadata in command shell
-[[Use ncdump to view the NetCDF header|Outputs:-GOTM-NPZD#view-gotm-npzdnc-metadata-in-command-shell]] and view variable names, units, etc.
+[[Use ncdump to view the NetCDF header|Outputs:0D-GOTM-NPZD#view-netcdf-file-gotm-npzdnc-metadata-in-command-shell]] to view variable names, units, etc.
+
+https://github.com/NOAA-GLERL/FABM-demo/wiki/Required-Software-and-Useful-Tools#netcdf-tools
+
+0D-GOTM-NPZD#view-netcdf-file-gotm-npzdnc-metadata-in-command-shell
 #
 
 ### use R / RStudio to plot NetCDF variables

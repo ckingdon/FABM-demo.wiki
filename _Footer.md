@@ -1,2 +1,2 @@
 **This repository and the associated wiki pages are not presented or endorsed by the developers of FABM, FVCOM, ERSEM, or GOTM. They only serve to demonstrate the setup and use of those softwares by CIGLR/GLERL staff for research purposes.**   Please see the repo's [README](https://github.com/NOAA-GLERL/FABM-demo) page for more details. 
-If you find something that requires further explanation, feel free to contact ckingdon-noaa (Clayton) directly, or post comments via the [issues](https://github.com/NOAA-GLERL/FABM-tutorial/issues) page.
+If you find something that requires further explanation, feel free to post comments via the [issues](https://github.com/NOAA-GLERL/FABM-tutorial/issues) page.

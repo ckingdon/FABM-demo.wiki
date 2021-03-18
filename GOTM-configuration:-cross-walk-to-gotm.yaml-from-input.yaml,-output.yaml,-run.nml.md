@@ -1,3 +1,6 @@
+
+** NOTE: This page is out of date and not accurate. **
+
 This is a brief explanation of how variables and settings from input files for past versions of `gotm` or `famb0d` (input.yaml, run.nml, output.yaml) can be cross-walked to fit into more modern `gotm.yaml` configuration file. These settings have not yet been tested. I plan to test them in the upcoming GOTM-ERSEM 1D demonstration and will update this page with what I learn from that demonstration. Note that `gotm.yaml` is not used by `fabm0d`.
 
 #### creating a template GOTM yaml configuration file

@@ -1,4 +1,4 @@
-Configuration files: [1d-gotm-nnsa](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-couette) 
+Configuration files: [1d-gotm-nnsa](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa) 
 
 #### prepare working directory and inputs
 The workspace will be created as it was in earlier examples. Make a working directory and create a symbolic link to `gotm` in it. Download input and configuration files from [1d-gotm-nnsa](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa) and copy/move them to this directory. 
@@ -33,8 +33,7 @@ link to repo folder/files
 explain each file with `gotm.yaml` snippets
 
 #### fabm.yaml
-must be named `fabm.yaml`
-`gotm` binary can not point to this file .. it just looks for any file named `fabm.yaml`
+The file must be named `fabm.yaml`. The `gotm` binary looks for any file named `fabm.yaml` in the current directory. There is no way to point to fabm.yaml via an argument.
 #
 
 ### Data Files
