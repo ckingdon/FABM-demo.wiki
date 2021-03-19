@@ -2,7 +2,7 @@
 **biogeochemical models**:  NPZD 
 **FABM-demo files**: [1d-gotm-nnsa-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa-npzd)
 
-This is simply an extension of the [[1D: GOTM NNS Annual]] example, with the addition of an NPZD biogeochemical model.
+This is an extension of the [[1D: GOTM NNS Annual]] example, with the addition of an NPZD biogeochemical model.
     
 - [[Compiling the gotm Binary]]
 - [[Model Inputs: 1D GOTM with NPZD]]
