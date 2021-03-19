@@ -1,6 +1,6 @@
 **hydrodynamic model**: **hydrodynamic model**: [GOTM homepage](https://gotm.net/portfolio/) | [GOTM code](https://github.com/gotm-model/code)  
-**biogeochemical models**:  NPZD 
-**FABM-demo files**: [1d-gotm-nnsa-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa-npzd)
+**biogeochemical models**:  NPZD   
+**FABM-demo files**: [1d-gotm-nnsa-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa-npzd)  
 
 This is an extension of the [[1D: GOTM NNS Annual]] example, with the addition of an NPZD biogeochemical model.
     
