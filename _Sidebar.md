@@ -1,5 +1,3 @@
-[[Wiki Home|Home]]
-
 [[Preamble]]
 
 **Examples & Scenarios**
