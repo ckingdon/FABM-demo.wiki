@@ -1,4 +1,4 @@
-[[Preamble|Home]]
+[[Preamble/Home|Home]]
 
 **Examples & Scenarios**
 1. [[0D: GOTM with NPZD]]
