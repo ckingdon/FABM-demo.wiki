@@ -45,4 +45,4 @@
 1. CLI tools
 2. Plotting Model Outputs
 
-[References](https://github.com/NOAA-GLERL/FABM-tutorial/wiki/References)
+[References](https://github.com/ckingdon/FABM-tutorial/wiki/References)
