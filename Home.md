@@ -1,4 +1,4 @@
-*This is a copy of some work I did at University of Michigan CIGLR while working with folks from NOAA-GLERL.*
+***This is a snapshot of some work I did at University of Michigan CIGLR while working with folks from NOAA-GLERL. Some links may be broken, and the work was not completed before I left. Please do not rely on this as a guide for using FABM/GOTM/ERSEM/etc. I've placed this here for my own reference.***
 
 This wiki offers examples of how aquatic biogeochemical models can be linked to hydrodynamic models via [FABM](https://github.com/fabm-model/fabm), the Framework for Aquatic Biogeochemical Models ([Bruggeman & Bolding, 2014](References)). The NOAA-GLERL [FABM-demo repository ](https://github.com/ckingdon/FABM-demo) houses sample configuration and data files, while this wiki (which is a repository unto itself) provides coarse instructions and demonstrations of various FABM applications.
 
