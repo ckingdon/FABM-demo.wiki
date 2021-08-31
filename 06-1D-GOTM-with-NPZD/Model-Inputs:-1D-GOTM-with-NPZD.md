@@ -1,9 +1,9 @@
-Configuration files: [1d-gotm-nnsa-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa-npzd) 
+Configuration files: [1d-gotm-nnsa-npzd](https://github.com/ckingdon/FABM-demo/tree/main/1d-gotm-nnsa-npzd) 
 
 This is a extension of [[Model Inputs: 1D GOTM NNSA]]. Refer to that wiki page for more information. 
 
 ## prepare working directory and inputs
-Create a workspace as in earlier examless. Make a working directory and create a symbolic link to `gotm` in it. Download input and configuration files from [1d-gotm-nnsa](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa) and copy/move them to this directory. 
+Create a workspace as in earlier examless. Make a working directory and create a symbolic link to `gotm` in it. Download input and configuration files from [1d-gotm-nnsa](https://github.com/ckingdon/FABM-demo/tree/main/1d-gotm-nnsa) and copy/move them to this directory. 
 
 ```console
 [~/fabm-demo]$ mkdir 1d-gotm-nnsa-npzd
@@ -28,7 +28,7 @@ drwxr-xr-x 2 4.0K Mar 18 18:49 variable_plots
 #
 
 ## gotm-nnsa-npzd.yaml
-Review [gotm-nnsa-npzd.yaml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-nnsa-npzd/gotm-nnsa-npzd.yaml). Here are some key sections.
+Review [gotm-nnsa-npzd.yaml](https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-nnsa-npzd/gotm-nnsa-npzd.yaml). Here are some key sections.
 
 #### `output:`
 ```yaml
@@ -84,8 +84,8 @@ If FABM has been compiled with GOTM support, a `fabm:` section can be appended t
 #
 
 ## `fabm.yaml`
-This [`fabm.yaml`](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-nnsa-npzd/fabm.yaml)
-is the same as the one used in the [0D GOTM NPZD](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-nnsa-npzd/fabm.yaml) example. Further explanation is provided there.
+This [`fabm.yaml`](https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-nnsa-npzd/fabm.yaml)
+is the same as the one used in the [0D GOTM NPZD](https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-nnsa-npzd/fabm.yaml) example. Further explanation is provided there.
 
 
 

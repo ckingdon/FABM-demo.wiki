@@ -1,7 +1,7 @@
-Configuration files: [1d-gotm-nnsa](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa) 
+Configuration files: [1d-gotm-nnsa](https://github.com/ckingdon/FABM-demo/tree/main/1d-gotm-nnsa) 
 
 ## prepare working directory and inputs
-Create a workspace as in earlier examless. Make a working directory and create a symbolic link to `gotm` in it. Download input and configuration files from [1d-gotm-nnsa](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa) and copy/move them to this directory. 
+Create a workspace as in earlier examless. Make a working directory and create a symbolic link to `gotm` in it. Download input and configuration files from [1d-gotm-nnsa](https://github.com/ckingdon/FABM-demo/tree/main/1d-gotm-nnsa) and copy/move them to this directory. 
 
 ```console
 [~/fabm-demo]$ mkdir 1d-gotm-nnsa
@@ -26,7 +26,7 @@ lrwxrwxrwx 1   15 Jan 21 18:35 gotm -> ../bin/bin/gotm
 #
 
 ## gotm.yaml
-Review [gotm.yaml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-nnsa/gotm.yaml). Here are some key sections.
+Review [gotm.yaml](https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-nnsa/gotm.yaml). Here are some key sections.
 
 #### `temperature:` and `salinity:`
 ```yaml

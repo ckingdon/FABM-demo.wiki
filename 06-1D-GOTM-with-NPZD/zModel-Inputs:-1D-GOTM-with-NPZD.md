@@ -1,7 +1,7 @@
-Configuration files: [1d-gotm-nnsa-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa-npzd) 
+Configuration files: [1d-gotm-nnsa-npzd](https://github.com/ckingdon/FABM-demo/tree/main/1d-gotm-nnsa-npzd) 
 
 #### prepare working directory and inputs
-The workspace will be created as it was in earlier examples. Make a working directory and create a symbolic link to `gotm` in it. Download input and configuration files from [1d-gotm-nnsa-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/1d-gotm-nnsa-npzd) them to this directory. 
+The workspace will be created as it was in earlier examples. Make a working directory and create a symbolic link to `gotm` in it. Download input and configuration files from [1d-gotm-nnsa-npzd](https://github.com/ckingdon/FABM-demo/tree/main/1d-gotm-nnsa-npzd) them to this directory. 
 
 ```console
 [~/fabm-demo]$ mkdir 1d-gotm-nnsa-npzd

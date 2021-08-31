@@ -88,7 +88,7 @@ Both `.h` header files are expanded behind the scenes when `make` is run and the
 [~]$ fpp -P -I/full/path/to/git/fabm/src/drivers/0d \
             -I/full/path/to/fabm-demo/git/fabm/include npzd.F90 npzd_fpp.F90
 ```
-This will create a preprocessor macro-expanded version of [`npzd.F90`](https://github.com/NOAA-GLERL/FABM-demo/blob/main/99-src_examples/npzd.F90) named [`npzd_fpp.F90`](https://github.com/NOAA-GLERL/FABM-demo/blob/main/99-src_examples/npzd_fpp.F90). ***Note that you must specify a new file name, otherwise the input file will be overwritten.***  
+This will create a preprocessor macro-expanded version of [`npzd.F90`](https://github.com/ckingdon/FABM-demo/blob/main/99-src_examples/npzd.F90) named [`npzd_fpp.F90`](https://github.com/ckingdon/FABM-demo/blob/main/99-src_examples/npzd_fpp.F90). ***Note that you must specify a new file name, otherwise the input file will be overwritten.***  
 `-I` is used to point to the directories that hold the `.h` files referenced by `npzd.F90`. 
 #
 

@@ -4,7 +4,7 @@ Only the `gotm` binary executable and `gotm.yaml` file are required. No input da
 #
 
 #### gotm.yaml
-Review this [`gotm.yaml`](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/gotm.yaml) for all details. Here are some important excerpts:
+Review this [`gotm.yaml`](https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-couette/gotm.yaml) for all details. Here are some important excerpts:
 
 ```YAML
 ...
@@ -98,17 +98,17 @@ variables:
 ```
 
 #### explore data with R
-[[plot_couette.R]](https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/plot_couette.R) shows how to parse and plot data. Plots from this script mimic those provided in the GOTM Idealized Case. 
+[[plot_couette.R]](https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-couette/plot_couette.R) shows how to parse and plot data. Plots from this script mimic those provided in the GOTM Idealized Case. 
 
 #### example output
 u: x-velocity profile  
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-u.png" width="600">  
+<img src="https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-u.png" width="600">  
 
 num: turbulent diffusivity of momentum profile  
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-num.png" width="600">  
+<img src="https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-num.png" width="600">  
 
 taux: turbulent flux of momentum (x) profile  
-<img src="https://github.com/NOAA-GLERL/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-taux.png" width="600">
+<img src="https://github.com/ckingdon/FABM-demo/blob/main/1d-gotm-couette/variable_plots/couette-flow-taux.png" width="600">
 
 
 
@@ -133,7 +133,7 @@ taux: turbulent flux of momentum (x) profile
 
 
 
-Note that the files provided by GOTM in their test cases repository seem to be an accumulation of files used in past and current versions of GOTM. That is, ***some*** files are outdated, redundant, unnecessary, and/or refer to past configuration formats (i.e. .nml files). Ideally, only the necessary files for the configurations used in these demonstration scenarios will be preserved in the [NOAA-GLERL FABM-demo repo](https://github.com/NOAA-GLERL/FABM-demo).
+Note that the files provided by GOTM in their test cases repository seem to be an accumulation of files used in past and current versions of GOTM. That is, ***some*** files are outdated, redundant, unnecessary, and/or refer to past configuration formats (i.e. .nml files). Ideally, only the necessary files for the configurations used in these demonstration scenarios will be preserved in the [NOAA-GLERL FABM-demo repo](https://github.com/ckingdon/FABM-demo).
 
 
 

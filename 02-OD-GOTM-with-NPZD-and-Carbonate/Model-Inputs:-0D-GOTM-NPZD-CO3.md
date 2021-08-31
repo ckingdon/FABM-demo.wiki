@@ -7,7 +7,7 @@ required files: `fabm-model-npzd-carbonate.yaml`, `run.nml`, `input.yaml`, `outp
 #
 
 #### prepare working directory and inputs
-Make a working directory and create a symbolic link to `fabm0d` in it. Copy input and configuration files from [0d-gotm-npzd-co3](https://github.com/NOAA-GLERL/FABM-demo/tree/main/0d-gotm-npzd-co3) to this directory. The [FABM-demo zip file](https://github.com/NOAA-GLERL/FABM-demo/archive/main.zip) contains all example data and configuration files.
+Make a working directory and create a symbolic link to `fabm0d` in it. Copy input and configuration files from [0d-gotm-npzd-co3](https://github.com/ckingdon/FABM-demo/tree/main/0d-gotm-npzd-co3) to this directory. The [FABM-demo zip file](https://github.com/ckingdon/FABM-demo/archive/main.zip) contains all example data and configuration files.
 
 ```console
 [~/fabm-demo]$ mkdir gotm-npzd-co3

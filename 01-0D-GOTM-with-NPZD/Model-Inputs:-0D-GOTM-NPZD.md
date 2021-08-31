@@ -9,7 +9,7 @@ _**Note:**_ The `fabm0d` binary uses the configuration files listed below (run.n
 #
 
 #### prepare working directory and inputs
-Make a working directory and create a symbolic link to `fabm0d` in it. Copy input and configuration files from [0d-gotm-npzd](https://github.com/NOAA-GLERL/FABM-demo/tree/main/0d-gotm-npzd) to this directory. The [FABM-demo zip file](https://github.com/NOAA-GLERL/FABM-demo/archive/main.zip) contains all example data and configuration files.
+Make a working directory and create a symbolic link to `fabm0d` in it. Copy input and configuration files from [0d-gotm-npzd](https://github.com/ckingdon/FABM-demo/tree/main/0d-gotm-npzd) to this directory. The [FABM-demo zip file](https://github.com/ckingdon/FABM-demo/archive/main.zip) contains all example data and configuration files.
 
 ```console
 [~/fabm-demo]$ mkdir gotm-npzd
@@ -81,7 +81,7 @@ tkref: how much detail is needed here?
 #
 
 #### fabm-gotm-npzd.yaml
-[fabm-gotm-npzd.yaml](https://github.com/NOAA-GLERL/FABM-demo/blob/main/0d-gotm-npzd/fabm-gotm-npzd.yaml) is a YAML-formatted text file that contains the configuration for biogeochemical models to be used. Each biogeochemical model falls immediately beneath the `instances:` level and is given an arbitrary name (e.g. `npzd:`). Biogeochemical models are linked to a single host hydrodynamic model, and this very simple example demonstrates how one could parameterize and initialize a `gotm/npzd` model instance.
+[fabm-gotm-npzd.yaml](https://github.com/ckingdon/FABM-demo/blob/main/0d-gotm-npzd/fabm-gotm-npzd.yaml) is a YAML-formatted text file that contains the configuration for biogeochemical models to be used. Each biogeochemical model falls immediately beneath the `instances:` level and is given an arbitrary name (e.g. `npzd:`). Biogeochemical models are linked to a single host hydrodynamic model, and this very simple example demonstrates how one could parameterize and initialize a `gotm/npzd` model instance.
 ```YAML
 instances:
   npzd:
